@@ -53,7 +53,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 1349.7,
     "pa": 1500.36,
     "streak": "L1",
-    "playoff": "69%"
+    "playoff": "72%"
   },
   {
     "team": "peters",
@@ -65,6 +65,6 @@ window.LEAGUE_STANDINGS = [
     "pf": 1361.68,
     "pa": 1589.66,
     "streak": "L3",
-    "playoff": "33%"
+    "playoff": "31%"
   }
 ];
