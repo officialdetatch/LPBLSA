@@ -14,8 +14,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".667",
     "gb": "--",
-    "pf": 10728,
-    "pa": 9325.5,
+    "pf": 11085.75,
+    "pa": 9539,
     "streak": "W2",
     "playoff": "92%"
   },
@@ -26,10 +26,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".667",
     "gb": "--",
-    "pf": 10415.25,
-    "pa": 9749.75,
+    "pf": 10606.25,
+    "pa": 10210.75,
     "streak": "W3",
-    "playoff": "91%"
+    "playoff": "90%"
   },
   {
     "team": "sin-talento",
@@ -38,10 +38,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".500",
     "gb": "1",
-    "pf": 10273.25,
-    "pa": 10523.75,
+    "pf": 10645.25,
+    "pa": 10884.5,
     "streak": "L1",
-    "playoff": "73%"
+    "playoff": "74%"
   },
   {
     "team": "puntos",
@@ -50,8 +50,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".500",
     "gb": "1",
-    "pf": 11249.5,
-    "pa": 10543.75,
+    "pf": 11710.5,
+    "pa": 10734.75,
     "streak": "L2",
     "playoff": "84%"
   },
@@ -62,10 +62,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".333",
     "gb": "2",
-    "pf": 9770.75,
-    "pa": 9991.5,
+    "pf": 10131.5,
+    "pa": 10363.5,
     "streak": "W1",
-    "playoff": "38%"
+    "playoff": "39%"
   },
   {
     "team": "concheros",
@@ -74,9 +74,9 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".333",
     "gb": "2",
-    "pf": 8509.25,
-    "pa": 10811.75,
+    "pf": 8722.75,
+    "pa": 11169.5,
     "streak": "L3",
-    "playoff": "22%"
+    "playoff": "20%"
   }
 ];
