@@ -17,7 +17,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 11312.75,
     "pa": 9696.75,
     "streak": "W2",
-    "playoff": "92%"
+    "playoff": "91%"
   },
   {
     "team": "imcebollin",
@@ -65,7 +65,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 10473.75,
     "pa": 10624.25,
     "streak": "W1",
-    "playoff": "39%"
+    "playoff": "40%"
   },
   {
     "team": "concheros",
