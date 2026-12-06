@@ -17,7 +17,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 11342.5,
     "pa": 9696.75,
     "streak": "W2",
-    "playoff": "91%"
+    "playoff": "92%"
   },
   {
     "team": "imcebollin",
@@ -29,7 +29,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 11026,
     "pa": 10553.25,
     "streak": "W3",
-    "playoff": "91%"
+    "playoff": "90%"
   },
   {
     "team": "sin-talento",
@@ -41,7 +41,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 11034,
     "pa": 11271.75,
     "streak": "L1",
-    "playoff": "77%"
+    "playoff": "76%"
   },
   {
     "team": "puntos",
@@ -77,6 +77,6 @@ window.LEAGUE_STANDINGS = [
     "pf": 8880.5,
     "pa": 11426.25,
     "streak": "L3",
-    "playoff": "19%"
+    "playoff": "20%"
   }
 ];
