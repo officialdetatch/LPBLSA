@@ -14,10 +14,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".714",
     "gb": "--",
-    "pf": 11691.25,
-    "pa": 9924.75,
+    "pf": 11741.5,
+    "pa": 10135,
     "streak": "W3",
-    "playoff": "95%"
+    "playoff": "94%"
   },
   {
     "team": "puntos",
@@ -26,8 +26,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".571",
     "gb": "1",
-    "pf": 12337.25,
-    "pa": 11414.5,
+    "pf": 12504.75,
+    "pa": 11567.25,
     "streak": "W1",
     "playoff": "89%"
   },
@@ -38,8 +38,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".571",
     "gb": "1",
-    "pf": 11288,
-    "pa": 10837.5,
+    "pf": 11498.25,
+    "pa": 10887.75,
     "streak": "L1",
     "playoff": "88%"
   },
@@ -50,8 +50,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".429",
     "gb": "2",
-    "pf": 11216.75,
-    "pa": 11502.75,
+    "pf": 11253.5,
+    "pa": 11605.75,
     "streak": "L2",
     "playoff": "60%"
   },
@@ -62,8 +62,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".429",
     "gb": "2",
-    "pf": 10747.75,
-    "pa": 10935,
+    "pf": 10900.5,
+    "pa": 11106.5,
     "streak": "W2",
     "playoff": "54%"
   },
@@ -74,8 +74,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".286",
     "gb": "3",
-    "pf": 9108.5,
-    "pa": 11775,
+    "pf": 9211.5,
+    "pa": 11807.75,
     "streak": "L4",
     "playoff": "14%"
   }

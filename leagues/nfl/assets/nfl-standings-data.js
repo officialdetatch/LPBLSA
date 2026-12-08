@@ -9,51 +9,51 @@
 window.LEAGUE_STANDINGS = [
   {
     "team": "mugiwaras",
-    "w": 8,
+    "w": 9,
     "l": 1,
     "t": 0,
-    "pct": ".889",
+    "pct": ".900",
     "gb": "--",
-    "pf": 1705.6,
-    "pa": 1366.64,
-    "streak": "W6",
+    "pf": 1854.4,
+    "pa": 1491.88,
+    "streak": "W7",
     "playoff": "100%"
   },
   {
     "team": "sierra",
     "w": 6,
-    "l": 4,
+    "l": 5,
     "t": 0,
-    "pct": ".600",
-    "gb": "2.5",
-    "pf": 1651.76,
-    "pa": 1566.56,
-    "streak": "W3",
+    "pct": ".545",
+    "gb": "3.5",
+    "pf": 1777,
+    "pa": 1715.36,
+    "streak": "L1",
     "playoff": "100%"
   },
   {
     "team": "hobbit",
     "w": 5,
-    "l": 4,
+    "l": 5,
     "t": 0,
-    "pct": ".556",
-    "gb": "3",
-    "pf": 1438.32,
-    "pa": 1428.62,
-    "streak": "W1",
+    "pct": ".500",
+    "gb": "4",
+    "pf": 1559.2,
+    "pa": 1581.8,
+    "streak": "L1",
     "playoff": "100%"
   },
   {
     "team": "puntos",
-    "w": 3,
+    "w": 4,
     "l": 7,
     "t": 0,
-    "pct": ".300",
+    "pct": ".364",
     "gb": "5.5",
-    "pf": 1515.84,
-    "pa": 1682.36,
-    "streak": "L2",
-    "playoff": "63%"
+    "pf": 1669.02,
+    "pa": 1803.24,
+    "streak": "W1",
+    "playoff": "74%"
   },
   {
     "team": "peters",
@@ -61,10 +61,10 @@ window.LEAGUE_STANDINGS = [
     "l": 8,
     "t": 0,
     "pct": ".200",
-    "gb": "6.5",
+    "gb": "7",
     "pf": 1477.96,
     "pa": 1745.3,
     "streak": "L4",
-    "playoff": "37%"
+    "playoff": "26%"
   }
 ];
