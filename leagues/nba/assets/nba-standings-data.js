@@ -17,7 +17,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 11838.5,
     "pa": 10326.25,
     "streak": "W3",
-    "playoff": "94%"
+    "playoff": "95%"
   },
   {
     "team": "puntos",
@@ -53,7 +53,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 11345.5,
     "pa": 11638.25,
     "streak": "L2",
-    "playoff": "61%"
+    "playoff": "62%"
   },
   {
     "team": "mugiwaras",
