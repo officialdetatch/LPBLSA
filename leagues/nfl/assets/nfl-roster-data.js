@@ -341,7 +341,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "SEA",
         "pos": "D/ST",
-        "fpts": 32.09,
+        "fpts": 31.97,
         "avg": 9.38,
         "last": 17
       },
@@ -662,7 +662,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "PHI",
         "pos": "WR",
-        "fpts": 48.73,
+        "fpts": 49.47,
         "avg": 14.26,
         "last": 0
       },
@@ -930,7 +930,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "PHI",
         "pos": "RB",
-        "fpts": 38.45,
+        "fpts": 38.51,
         "avg": 8.94,
         "last": 5.6
       },
@@ -1096,7 +1096,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "LAC",
     "pos": "WR",
-    "fpts": 40.86,
+    "fpts": 40.71,
     "avg": 8.92,
     "last": 2.8
   },
@@ -1445,16 +1445,6 @@ window.FREE_AGENTS = [
     "last": 6.7
   },
   {
-    "name": "Drake Maye",
-    "espn": "4431452",
-    "status": "OUT",
-    "team_abbr": "NE",
-    "pos": "QB",
-    "fpts": 0,
-    "avg": 18.22,
-    "last": 0
-  },
-  {
     "name": "Cam Ward",
     "espn": "4688380",
     "status": null,
@@ -1463,6 +1453,16 @@ window.FREE_AGENTS = [
     "fpts": 70.29,
     "avg": 16.46,
     "last": 21.54
+  },
+  {
+    "name": "Drake Maye",
+    "espn": "4431452",
+    "status": "OUT",
+    "team_abbr": "NE",
+    "pos": "QB",
+    "fpts": 0,
+    "avg": 18.22,
+    "last": 0
   },
   {
     "name": "Chig Okonkwo",
@@ -1584,6 +1584,15 @@ window.FREE_AGENTS = [
     "last": 26.5
   },
   {
+    "name": "Packers",
+    "status": null,
+    "team_abbr": "GB",
+    "pos": "D/ST",
+    "fpts": 18.36,
+    "avg": 6.38,
+    "last": 0
+  },
+  {
     "name": "Keenan Allen",
     "espn": "15818",
     "status": null,
@@ -1594,13 +1603,14 @@ window.FREE_AGENTS = [
     "last": 2.3
   },
   {
-    "name": "Packers",
+    "name": "Cade Otton",
+    "espn": "4243331",
     "status": null,
-    "team_abbr": "GB",
-    "pos": "D/ST",
-    "fpts": 18.36,
-    "avg": 6.38,
-    "last": 0
+    "team_abbr": "TB",
+    "pos": "TE",
+    "fpts": 28.56,
+    "avg": 5.17,
+    "last": 17
   },
   {
     "name": "Xavier Worthy",
@@ -1611,16 +1621,6 @@ window.FREE_AGENTS = [
     "fpts": 18.21,
     "avg": 5.24,
     "last": 0
-  },
-  {
-    "name": "Cade Otton",
-    "espn": "4243331",
-    "status": null,
-    "team_abbr": "TB",
-    "pos": "TE",
-    "fpts": 28.56,
-    "avg": 5.17,
-    "last": 17
   },
   {
     "name": "Hunter Henry",
@@ -1692,6 +1692,16 @@ window.FREE_AGENTS = [
     "last": 11.4
   },
   {
+    "name": "Makai Lemon",
+    "espn": "4870795",
+    "status": null,
+    "team_abbr": "PHI",
+    "pos": "WR",
+    "fpts": 23.41,
+    "avg": 6.15,
+    "last": 6.7
+  },
+  {
     "name": "Brenton Strange",
     "espn": "4430539",
     "status": null,
@@ -1700,16 +1710,6 @@ window.FREE_AGENTS = [
     "fpts": 21.68,
     "avg": 6.33,
     "last": 0
-  },
-  {
-    "name": "Makai Lemon",
-    "espn": "4870795",
-    "status": null,
-    "team_abbr": "PHI",
-    "pos": "WR",
-    "fpts": 23.08,
-    "avg": 6.15,
-    "last": 6.7
   },
   {
     "name": "Pat Freiermuth",
@@ -1727,7 +1727,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "SEA",
     "pos": "QB",
-    "fpts": 54.79,
+    "fpts": 54.76,
     "avg": 14.3,
     "last": 29.36
   },
@@ -1846,7 +1846,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "PHI",
     "pos": "D/ST",
-    "fpts": 13.79,
+    "fpts": 13.8,
     "avg": 3.54,
     "last": 3
   },
