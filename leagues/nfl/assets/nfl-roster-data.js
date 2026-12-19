@@ -1260,6 +1260,15 @@ window.FREE_AGENTS = [
     "last": 7
   },
   {
+    "name": "Texans",
+    "status": null,
+    "team_abbr": "HOU",
+    "pos": "D/ST",
+    "fpts": 24.8,
+    "avg": 5.46,
+    "last": 5
+  },
+  {
     "name": "Matthew Stafford",
     "espn": "12483",
     "status": null,
@@ -1268,15 +1277,6 @@ window.FREE_AGENTS = [
     "fpts": 45.63,
     "avg": 13.96,
     "last": 5.04
-  },
-  {
-    "name": "Texans",
-    "status": null,
-    "team_abbr": "HOU",
-    "pos": "D/ST",
-    "fpts": 24.8,
-    "avg": 5.46,
-    "last": 5
   },
   {
     "name": "Emmett Johnson",
@@ -1377,6 +1377,15 @@ window.FREE_AGENTS = [
     "last": 7.8
   },
   {
+    "name": "Browns",
+    "status": null,
+    "team_abbr": "CLE",
+    "pos": "D/ST",
+    "fpts": 27.42,
+    "avg": 6.54,
+    "last": 8
+  },
+  {
     "name": "Woody Marks",
     "espn": "4429059",
     "status": null,
@@ -1385,15 +1394,6 @@ window.FREE_AGENTS = [
     "fpts": 37.79,
     "avg": 7.59,
     "last": 7
-  },
-  {
-    "name": "Browns",
-    "status": null,
-    "team_abbr": "CLE",
-    "pos": "D/ST",
-    "fpts": 27.42,
-    "avg": 6.54,
-    "last": 8
   },
   {
     "name": "Jordan Mason",
@@ -1545,6 +1545,16 @@ window.FREE_AGENTS = [
     "last": 4.5
   },
   {
+    "name": "Anthony Richardson Sr.",
+    "espn": "4429084",
+    "status": null,
+    "team_abbr": "IND",
+    "pos": "QB",
+    "fpts": 63.17,
+    "avg": 8.87,
+    "last": 26.5
+  },
+  {
     "name": "Bills",
     "status": null,
     "team_abbr": "BUF",
@@ -1564,14 +1574,13 @@ window.FREE_AGENTS = [
     "last": 0
   },
   {
-    "name": "Anthony Richardson Sr.",
-    "espn": "4429084",
+    "name": "Packers",
     "status": null,
-    "team_abbr": "IND",
-    "pos": "QB",
-    "fpts": 63.17,
-    "avg": 8.87,
-    "last": 26.5
+    "team_abbr": "GB",
+    "pos": "D/ST",
+    "fpts": 18.36,
+    "avg": 6.38,
+    "last": 0
   },
   {
     "name": "Dylan Sampson",
@@ -1582,15 +1591,6 @@ window.FREE_AGENTS = [
     "fpts": 31,
     "avg": 7.3,
     "last": 13.1
-  },
-  {
-    "name": "Packers",
-    "status": null,
-    "team_abbr": "GB",
-    "pos": "D/ST",
-    "fpts": 18.36,
-    "avg": 6.38,
-    "last": 0
   },
   {
     "name": "Cade Otton",
@@ -1653,16 +1653,6 @@ window.FREE_AGENTS = [
     "last": 10
   },
   {
-    "name": "Mark Andrews",
-    "espn": "3116365",
-    "status": null,
-    "team_abbr": "BAL",
-    "pos": "TE",
-    "fpts": 13.71,
-    "avg": 4.75,
-    "last": 0.9
-  },
-  {
     "name": "J.K. Dobbins",
     "espn": "4241985",
     "status": null,
@@ -1671,6 +1661,16 @@ window.FREE_AGENTS = [
     "fpts": 20.47,
     "avg": 6.25,
     "last": 10.7
+  },
+  {
+    "name": "Mark Andrews",
+    "espn": "3116365",
+    "status": null,
+    "team_abbr": "BAL",
+    "pos": "TE",
+    "fpts": 13.71,
+    "avg": 4.75,
+    "last": 0.9
   },
   {
     "name": "Lions",
@@ -1921,6 +1921,16 @@ window.FREE_AGENTS = [
     "last": 0
   },
   {
+    "name": "Raheim Sanders",
+    "espn": "4601080",
+    "status": null,
+    "team_abbr": "CLE",
+    "pos": "RB",
+    "fpts": 15.05,
+    "avg": 5.15,
+    "last": 22.7
+  },
+  {
     "name": "Jets",
     "status": null,
     "team_abbr": "NYJ",
@@ -1967,16 +1977,6 @@ window.FREE_AGENTS = [
     "fpts": 32.46,
     "avg": 16.65,
     "last": 0
-  },
-  {
-    "name": "Raheim Sanders",
-    "espn": "4601080",
-    "status": null,
-    "team_abbr": "CLE",
-    "pos": "RB",
-    "fpts": 15.05,
-    "avg": 5.15,
-    "last": 22.7
   },
   {
     "name": "Brian Thomas Jr.",
