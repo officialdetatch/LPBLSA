@@ -1250,6 +1250,16 @@ window.FREE_AGENTS = [
     "last": 11.6
   },
   {
+    "name": "Spencer Shrader",
+    "espn": "4571557",
+    "status": null,
+    "team_abbr": "IND",
+    "pos": "K",
+    "fpts": 42.57,
+    "avg": 10.31,
+    "last": 7
+  },
+  {
     "name": "Matthew Stafford",
     "espn": "12483",
     "status": null,
@@ -1277,16 +1287,6 @@ window.FREE_AGENTS = [
     "fpts": 20.78,
     "avg": 10.05,
     "last": 0.4
-  },
-  {
-    "name": "Spencer Shrader",
-    "espn": "4571557",
-    "status": null,
-    "team_abbr": "IND",
-    "pos": "K",
-    "fpts": 42.57,
-    "avg": 10.31,
-    "last": 7
   },
   {
     "name": "Buccaneers",
@@ -1387,6 +1387,15 @@ window.FREE_AGENTS = [
     "last": 7
   },
   {
+    "name": "Browns",
+    "status": null,
+    "team_abbr": "CLE",
+    "pos": "D/ST",
+    "fpts": 27.42,
+    "avg": 6.54,
+    "last": 8
+  },
+  {
     "name": "Jordan Mason",
     "espn": "4360569",
     "status": null,
@@ -1395,15 +1404,6 @@ window.FREE_AGENTS = [
     "fpts": 35.01,
     "avg": 7.89,
     "last": 10.5
-  },
-  {
-    "name": "Browns",
-    "status": null,
-    "team_abbr": "CLE",
-    "pos": "D/ST",
-    "fpts": 27.42,
-    "avg": 6.54,
-    "last": 8
   },
   {
     "name": "Puka Nacua",
@@ -1445,16 +1445,6 @@ window.FREE_AGENTS = [
     "last": 21.54
   },
   {
-    "name": "Drake Maye",
-    "espn": "4431452",
-    "status": "OUT",
-    "team_abbr": "NE",
-    "pos": "QB",
-    "fpts": 0,
-    "avg": 18.22,
-    "last": 0
-  },
-  {
     "name": "Pat Bryant",
     "espn": "4600981",
     "status": null,
@@ -1465,14 +1455,14 @@ window.FREE_AGENTS = [
     "last": 15.9
   },
   {
-    "name": "Tucker Kraft",
-    "espn": "4572680",
-    "status": "IR",
-    "team_abbr": "GB",
-    "pos": "TE",
+    "name": "Drake Maye",
+    "espn": "4431452",
+    "status": "OUT",
+    "team_abbr": "NE",
+    "pos": "QB",
     "fpts": 0,
-    "avg": 6.62,
-    "last": 6.7
+    "avg": 18.22,
+    "last": 0
   },
   {
     "name": "Chig Okonkwo",
@@ -1483,6 +1473,16 @@ window.FREE_AGENTS = [
     "fpts": 27.49,
     "avg": 5.1,
     "last": 2.7
+  },
+  {
+    "name": "Tucker Kraft",
+    "espn": "4572680",
+    "status": "IR",
+    "team_abbr": "GB",
+    "pos": "TE",
+    "fpts": 0,
+    "avg": 6.62,
+    "last": 6.7
   },
   {
     "name": "Chris Boswell",
@@ -1535,15 +1535,6 @@ window.FREE_AGENTS = [
     "last": 6.3
   },
   {
-    "name": "Bills",
-    "status": null,
-    "team_abbr": "BUF",
-    "pos": "D/ST",
-    "fpts": 23.43,
-    "avg": 5.08,
-    "last": -6
-  },
-  {
     "name": "Courtland Sutton",
     "espn": "3128429",
     "status": null,
@@ -1552,6 +1543,15 @@ window.FREE_AGENTS = [
     "fpts": 26.17,
     "avg": 4.35,
     "last": 4.5
+  },
+  {
+    "name": "Bills",
+    "status": null,
+    "team_abbr": "BUF",
+    "pos": "D/ST",
+    "fpts": 23.43,
+    "avg": 5.08,
+    "last": -6
   },
   {
     "name": "David Montgomery",
@@ -1702,16 +1702,6 @@ window.FREE_AGENTS = [
     "last": 6.7
   },
   {
-    "name": "Brenton Strange",
-    "espn": "4430539",
-    "status": null,
-    "team_abbr": "JAX",
-    "pos": "TE",
-    "fpts": 21.27,
-    "avg": 6.33,
-    "last": 0
-  },
-  {
     "name": "Pat Freiermuth",
     "espn": "4361411",
     "status": null,
@@ -1720,6 +1710,16 @@ window.FREE_AGENTS = [
     "fpts": 25.46,
     "avg": 7.85,
     "last": 7.2
+  },
+  {
+    "name": "Brenton Strange",
+    "espn": "4430539",
+    "status": null,
+    "team_abbr": "JAX",
+    "pos": "TE",
+    "fpts": 21.27,
+    "avg": 6.33,
+    "last": 0
   },
   {
     "name": "Sam Darnold",
@@ -1921,16 +1921,6 @@ window.FREE_AGENTS = [
     "last": 0
   },
   {
-    "name": "Mike Gesicki",
-    "espn": "3116164",
-    "status": null,
-    "team_abbr": "CIN",
-    "pos": "TE",
-    "fpts": 21.84,
-    "avg": 6.96,
-    "last": 4.9
-  },
-  {
     "name": "Kaelon Black",
     "espn": "4696044",
     "status": null,
@@ -1939,6 +1929,16 @@ window.FREE_AGENTS = [
     "fpts": 22.44,
     "avg": 5.54,
     "last": 9.1
+  },
+  {
+    "name": "Mike Gesicki",
+    "espn": "3116164",
+    "status": null,
+    "team_abbr": "CIN",
+    "pos": "TE",
+    "fpts": 21.84,
+    "avg": 6.96,
+    "last": 4.9
   },
   {
     "name": "Bengals",
