@@ -1289,6 +1289,15 @@ window.FREE_AGENTS = [
     "last": 2.4
   },
   {
+    "name": "Buccaneers",
+    "status": null,
+    "team_abbr": "TB",
+    "pos": "D/ST",
+    "fpts": 23.96,
+    "avg": 8.31,
+    "last": 9
+  },
+  {
     "name": "Emmett Johnson",
     "espn": "4832955",
     "status": null,
@@ -1297,15 +1306,6 @@ window.FREE_AGENTS = [
     "fpts": 20.78,
     "avg": 10.05,
     "last": 0.4
-  },
-  {
-    "name": "Buccaneers",
-    "status": null,
-    "team_abbr": "TB",
-    "pos": "D/ST",
-    "fpts": 23.96,
-    "avg": 8.31,
-    "last": 9
   },
   {
     "name": "Jason Sanders",
@@ -1416,15 +1416,6 @@ window.FREE_AGENTS = [
     "last": 0
   },
   {
-    "name": "Rams",
-    "status": null,
-    "team_abbr": "LAR",
-    "pos": "D/ST",
-    "fpts": 30.16,
-    "avg": 6.15,
-    "last": 0
-  },
-  {
     "name": "Cam Ward",
     "espn": "4688380",
     "status": null,
@@ -1433,6 +1424,15 @@ window.FREE_AGENTS = [
     "fpts": 70.3,
     "avg": 16.46,
     "last": 21.54
+  },
+  {
+    "name": "Rams",
+    "status": null,
+    "team_abbr": "LAR",
+    "pos": "D/ST",
+    "fpts": 30.16,
+    "avg": 6.15,
+    "last": 0
   },
   {
     "name": "A.J. Brown",
@@ -1495,16 +1495,6 @@ window.FREE_AGENTS = [
     "last": 6.7
   },
   {
-    "name": "Chris Boswell",
-    "espn": "17372",
-    "status": "Q",
-    "team_abbr": "PIT",
-    "pos": "K",
-    "fpts": 29.72,
-    "avg": 9.46,
-    "last": 11
-  },
-  {
     "name": "Rico Dowdle",
     "espn": "4038815",
     "status": null,
@@ -1523,6 +1513,16 @@ window.FREE_AGENTS = [
     "fpts": 16.99,
     "avg": 7.13,
     "last": 0
+  },
+  {
+    "name": "Chris Boswell",
+    "espn": "17372",
+    "status": "Q",
+    "team_abbr": "PIT",
+    "pos": "K",
+    "fpts": 29.72,
+    "avg": 9.46,
+    "last": 11
   },
   {
     "name": "Anthony Richardson Sr.",
