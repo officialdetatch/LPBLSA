@@ -156,8 +156,8 @@ window.LEAGUE_ROSTERS = {
         "team_abbr": "KC",
         "pos": "D/ST",
         "fpts": 22.97,
-        "avg": 7,
-        "last": 8
+        "avg": 6.86,
+        "last": 6
       },
       {
         "name": "Brandon Aubrey",
@@ -253,8 +253,8 @@ window.LEAGUE_ROSTERS = {
         "team_abbr": "KC",
         "pos": "RB",
         "fpts": 62.59,
-        "avg": 20.85,
-        "last": 19.4
+        "avg": 21.29,
+        "last": 24.3
       },
       {
         "name": "Bucky Irving",
@@ -364,8 +364,8 @@ window.LEAGUE_ROSTERS = {
         "team_abbr": "KC",
         "pos": "QB",
         "fpts": 55.79,
-        "avg": 17.09,
-        "last": 2.58
+        "avg": 17.36,
+        "last": 6.46
       },
       {
         "name": "Derrick Henry",
@@ -384,8 +384,8 @@ window.LEAGUE_ROSTERS = {
         "team_abbr": "KC",
         "pos": "WR",
         "fpts": 23.77,
-        "avg": 7.3,
-        "last": 0.8
+        "avg": 7.38,
+        "last": 1.7
       },
       {
         "name": "Ravens",
@@ -673,8 +673,8 @@ window.LEAGUE_ROSTERS = {
         "team_abbr": "KC",
         "pos": "TE",
         "fpts": 29.35,
-        "avg": 10.57,
-        "last": 5.3
+        "avg": 10.81,
+        "last": 8.7
       },
       {
         "name": "Kyren Williams",
@@ -693,8 +693,8 @@ window.LEAGUE_ROSTERS = {
         "team_abbr": "NE",
         "pos": "RB",
         "fpts": 40.46,
-        "avg": 12.14,
-        "last": 9.1
+        "avg": 12.51,
+        "last": 14.4
       },
       {
         "name": "Caleb Williams",
@@ -784,8 +784,8 @@ window.LEAGUE_ROSTERS = {
         "team_abbr": "NE",
         "pos": "QB",
         "fpts": 49.7,
-        "avg": 7,
-        "last": 7.4
+        "avg": 8.13,
+        "last": 16.4
       }
     ],
     "ir": [
@@ -1230,16 +1230,6 @@ window.FREE_AGENTS = [
     "last": 1.1
   },
   {
-    "name": "Spencer Shrader",
-    "espn": "4571557",
-    "status": null,
-    "team_abbr": "IND",
-    "pos": "K",
-    "fpts": 27.86,
-    "avg": 9.71,
-    "last": 2
-  },
-  {
     "name": "Khalil Shakir",
     "espn": "4373678",
     "status": null,
@@ -1248,6 +1238,16 @@ window.FREE_AGENTS = [
     "fpts": 30.63,
     "avg": 10.11,
     "last": 22.5
+  },
+  {
+    "name": "Spencer Shrader",
+    "espn": "4571557",
+    "status": null,
+    "team_abbr": "IND",
+    "pos": "K",
+    "fpts": 27.86,
+    "avg": 9.71,
+    "last": 2
   },
   {
     "name": "RJ Harvey",
@@ -1314,8 +1314,8 @@ window.FREE_AGENTS = [
     "team_abbr": "KC",
     "pos": "RB",
     "fpts": 15.59,
-    "avg": 9.34,
-    "last": 0
+    "avg": 9.47,
+    "last": 1.9
   },
   {
     "name": "Lamar Jackson",
@@ -1619,8 +1619,8 @@ window.FREE_AGENTS = [
     "team_abbr": "KC",
     "pos": "WR",
     "fpts": 13.76,
-    "avg": 4.88,
-    "last": 0.2
+    "avg": 4.99,
+    "last": 1.7
   },
   {
     "name": "Drew Stevens",
@@ -1639,8 +1639,8 @@ window.FREE_AGENTS = [
     "team_abbr": "NE",
     "pos": "TE",
     "fpts": 18.38,
-    "avg": 6.56,
-    "last": 2.2
+    "avg": 7.3,
+    "last": 12.5
   },
   {
     "name": "Jordyn Tyson",
@@ -1838,8 +1838,8 @@ window.FREE_AGENTS = [
     "team_abbr": "NE",
     "pos": "WR",
     "fpts": 27.45,
-    "avg": 7.08,
-    "last": 1.8
+    "avg": 7.34,
+    "last": 4.2
   },
   {
     "name": "Alvin Kamara",
@@ -1877,8 +1877,8 @@ window.FREE_AGENTS = [
     "team_abbr": "NE",
     "pos": "WR",
     "fpts": 20.64,
-    "avg": 7.81,
-    "last": 0
+    "avg": 7.5,
+    "last": 3.5
   },
   {
     "name": "Cairo Santos",
