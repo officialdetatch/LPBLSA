@@ -41,7 +41,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 15090.25,
     "pa": 14186.75,
     "streak": "L1",
-    "playoff": "89%"
+    "playoff": "91%"
   },
   {
     "team": "sin-talento",
@@ -53,7 +53,7 @@ window.LEAGUE_STANDINGS = [
     "pf": 14572.25,
     "pa": 15063,
     "streak": "L1",
-    "playoff": "59%"
+    "playoff": "57%"
   },
   {
     "team": "mugiwaras",
