@@ -14,10 +14,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".667",
     "gb": "--",
-    "pf": 16118.25,
-    "pa": 14314,
+    "pf": 16220.5,
+    "pa": 14532.5,
     "streak": "W3",
-    "playoff": "96%"
+    "playoff": "97%"
   },
   {
     "team": "pantyman",
@@ -26,10 +26,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".667",
     "gb": "--",
-    "pf": 15313.75,
-    "pa": 13568,
+    "pf": 15501,
+    "pa": 13772.25,
     "streak": "W1",
-    "playoff": "96%"
+    "playoff": "95%"
   },
   {
     "team": "imcebollin",
@@ -38,10 +38,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".556",
     "gb": "1",
-    "pf": 15090.25,
-    "pa": 14186.75,
+    "pf": 15291.25,
+    "pa": 14446.5,
     "streak": "L1",
-    "playoff": "91%"
+    "playoff": "90%"
   },
   {
     "team": "sin-talento",
@@ -50,10 +50,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".444",
     "gb": "2",
-    "pf": 14572.25,
-    "pa": 15063,
+    "pf": 14790.75,
+    "pa": 15165.25,
     "streak": "L1",
-    "playoff": "57%"
+    "playoff": "58%"
   },
   {
     "team": "mugiwaras",
@@ -62,8 +62,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".444",
     "gb": "2",
-    "pf": 14149.25,
-    "pa": 14322,
+    "pf": 14353.5,
+    "pa": 14509.25,
     "streak": "W1",
     "playoff": "56%"
   },
@@ -74,9 +74,9 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".222",
     "gb": "4",
-    "pf": 11688.5,
-    "pa": 15478.5,
+    "pf": 11948.25,
+    "pa": 15679.5,
     "streak": "L6",
-    "playoff": "4%"
+    "playoff": "5%"
   }
 ];
