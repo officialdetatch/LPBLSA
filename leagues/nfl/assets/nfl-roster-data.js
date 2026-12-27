@@ -1702,16 +1702,6 @@ window.FREE_AGENTS = [
     "last": 5.8
   },
   {
-    "name": "Makai Lemon",
-    "espn": "4870795",
-    "status": null,
-    "team_abbr": "PHI",
-    "pos": "WR",
-    "fpts": 17,
-    "avg": 6.25,
-    "last": 5.4
-  },
-  {
     "name": "Brian Robinson Jr.",
     "espn": "4241474",
     "status": null,
@@ -1720,6 +1710,16 @@ window.FREE_AGENTS = [
     "fpts": 23.13,
     "avg": 8.06,
     "last": 5.8
+  },
+  {
+    "name": "Makai Lemon",
+    "espn": "4870795",
+    "status": null,
+    "team_abbr": "PHI",
+    "pos": "WR",
+    "fpts": 17,
+    "avg": 6.25,
+    "last": 5.4
   },
   {
     "name": "Caleb Douglas",
