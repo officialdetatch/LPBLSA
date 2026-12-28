@@ -56,9 +56,19 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "CIN",
         "pos": "QB",
-        "fpts": 39.68,
+        "fpts": 39.6,
         "avg": 22.26,
         "last": 21.48
+      },
+      {
+        "name": "Jahmyr Gibbs",
+        "espn": "4429795",
+        "status": null,
+        "team_abbr": "DET",
+        "pos": "RB",
+        "fpts": 45.23,
+        "avg": 27.24,
+        "last": 28.7
       },
       {
         "name": "D'Andre Swift",
@@ -66,19 +76,9 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "CHI",
         "pos": "RB",
-        "fpts": 33.9,
+        "fpts": 33.89,
         "avg": 15.53,
         "last": 21
-      },
-      {
-        "name": "Blake Corum",
-        "espn": "4429096",
-        "status": null,
-        "team_abbr": "LAR",
-        "pos": "RB",
-        "fpts": 31.37,
-        "avg": 13.1,
-        "last": 14
       },
       {
         "name": "CeeDee Lamb",
@@ -86,7 +86,7 @@ window.LEAGUE_ROSTERS = {
         "status": "Q",
         "team_abbr": "DAL",
         "pos": "WR",
-        "fpts": 34.24,
+        "fpts": 32.43,
         "avg": 17.05,
         "last": 9.2
       },
@@ -106,7 +106,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "JAX",
         "pos": "WR",
-        "fpts": 25.38,
+        "fpts": 26.05,
         "avg": 11.73,
         "last": 0.9
       },
@@ -121,24 +121,24 @@ window.LEAGUE_ROSTERS = {
         "last": 3.2
       },
       {
-        "name": "Jahmyr Gibbs",
-        "espn": "4429795",
-        "status": null,
-        "team_abbr": "DET",
-        "pos": "RB",
-        "fpts": 45.24,
-        "avg": 27.24,
-        "last": 28.7
-      },
-      {
         "name": "James Cook III",
         "espn": "4379399",
         "status": null,
         "team_abbr": "BUF",
         "pos": "RB",
-        "fpts": 32.43,
+        "fpts": 32.42,
         "avg": 17.39,
         "last": 11.6
+      },
+      {
+        "name": "Blake Corum",
+        "espn": "4429096",
+        "status": null,
+        "team_abbr": "LAR",
+        "pos": "RB",
+        "fpts": 32.16,
+        "avg": 13.1,
+        "last": 14
       },
       {
         "name": "Trevor Lawrence",
@@ -146,7 +146,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "JAX",
         "pos": "QB",
-        "fpts": 32.12,
+        "fpts": 32.68,
         "avg": 16.75,
         "last": 13.64
       },
@@ -155,7 +155,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "NO",
         "pos": "D/ST",
-        "fpts": 11.65,
+        "fpts": 11.94,
         "avg": 4.53,
         "last": 13
       },
@@ -177,7 +177,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "DAL",
         "pos": "K",
-        "fpts": 17.88,
+        "fpts": 17.61,
         "avg": 8.6,
         "last": 8
       },
@@ -197,7 +197,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "GB",
         "pos": "QB",
-        "fpts": 35.51,
+        "fpts": 35.5,
         "avg": 20,
         "last": 15.2
       },
@@ -227,7 +227,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "SEA",
         "pos": "TE",
-        "fpts": 12.27,
+        "fpts": 12.3,
         "avg": 6.08,
         "last": 8.8
       }
@@ -252,7 +252,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "RB",
-        "fpts": 41.81,
+        "fpts": 41.8,
         "avg": 20.82,
         "last": 15.6
       },
@@ -272,7 +272,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "CIN",
         "pos": "WR",
-        "fpts": 33.74,
+        "fpts": 33.68,
         "avg": 15.88,
         "last": 11.5
       },
@@ -322,7 +322,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "TEN",
         "pos": "RB",
-        "fpts": 29.93,
+        "fpts": 29.91,
         "avg": 14.69,
         "last": 18
       },
@@ -332,7 +332,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "DAL",
         "pos": "QB",
-        "fpts": 40.63,
+        "fpts": 40.61,
         "avg": 21.27,
         "last": 19.88
       },
@@ -363,7 +363,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "QB",
-        "fpts": 35.66,
+        "fpts": 35.65,
         "avg": 17.13,
         "last": 13.84
       },
@@ -373,7 +373,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "BAL",
         "pos": "RB",
-        "fpts": 21.97,
+        "fpts": 20.81,
         "avg": 13.33,
         "last": 0.4
       },
@@ -383,7 +383,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "WR",
-        "fpts": 17.4,
+        "fpts": 17.39,
         "avg": 8.01,
         "last": 15.6
       },
@@ -392,7 +392,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "BAL",
         "pos": "D/ST",
-        "fpts": 12.06,
+        "fpts": 12.18,
         "avg": 5.67,
         "last": 10
       },
@@ -402,7 +402,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "NYJ",
         "pos": "RB",
-        "fpts": 23.19,
+        "fpts": 23.58,
         "avg": 9.98,
         "last": 7
       },
@@ -412,7 +412,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "CLE",
         "pos": "WR",
-        "fpts": 20.28,
+        "fpts": 20.27,
         "avg": 7.99,
         "last": 16.4
       }
@@ -427,7 +427,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "HOU",
         "pos": "QB",
-        "fpts": 37.11,
+        "fpts": 37.1,
         "avg": 18.5,
         "last": 14.06
       },
@@ -437,7 +437,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "CAR",
         "pos": "RB",
-        "fpts": 40.83,
+        "fpts": 40.82,
         "avg": 21.61,
         "last": 16.7
       },
@@ -447,7 +447,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "PIT",
         "pos": "RB",
-        "fpts": 22.88,
+        "fpts": 22.87,
         "avg": 11.3,
         "last": 3.6
       },
@@ -467,7 +467,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "CIN",
         "pos": "WR",
-        "fpts": 22.75,
+        "fpts": 22.71,
         "avg": 14.44,
         "last": 6.8
       },
@@ -487,7 +487,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "NYG",
         "pos": "TE",
-        "fpts": 23.95,
+        "fpts": 23.59,
         "avg": 12.2,
         "last": 3
       },
@@ -517,7 +517,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "DEN",
         "pos": "QB",
-        "fpts": 35.21,
+        "fpts": 35.2,
         "avg": 14.85,
         "last": 18.44
       },
@@ -558,7 +558,7 @@ window.LEAGUE_ROSTERS = {
         "status": "OUT",
         "team_abbr": "CIN",
         "pos": "RB",
-        "fpts": 24.69,
+        "fpts": 22.59,
         "avg": 10.94,
         "last": 0
       },
@@ -568,7 +568,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "NYG",
         "pos": "WR",
-        "fpts": 26.01,
+        "fpts": 25.33,
         "avg": 11.79,
         "last": 18.4
       },
@@ -577,7 +577,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "MIN",
         "pos": "D/ST",
-        "fpts": 12.39,
+        "fpts": 12.56,
         "avg": 10.13,
         "last": 7
       },
@@ -587,7 +587,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "LV",
         "pos": "QB",
-        "fpts": 31.19,
+        "fpts": 31.18,
         "avg": 11.17,
         "last": 11.24
       },
@@ -612,7 +612,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "SF",
         "pos": "QB",
-        "fpts": 45.33,
+        "fpts": 45.31,
         "avg": 21.37,
         "last": 2.64
       },
@@ -622,7 +622,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "LAR",
         "pos": "RB",
-        "fpts": 16.56,
+        "fpts": 17.69,
         "avg": 12.35,
         "last": 7.6
       },
@@ -632,7 +632,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "NE",
         "pos": "RB",
-        "fpts": 28.35,
+        "fpts": 28.34,
         "avg": 12.11,
         "last": 6.4
       },
@@ -682,7 +682,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "JAX",
         "pos": "RB",
-        "fpts": 29.28,
+        "fpts": 25.36,
         "avg": 14.16,
         "last": 11.5
       },
@@ -692,7 +692,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "TB",
         "pos": "RB",
-        "fpts": 33.81,
+        "fpts": 33.8,
         "avg": 5.04,
         "last": 20.4
       },
@@ -721,7 +721,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "JAX",
         "pos": "K",
-        "fpts": 21.48,
+        "fpts": 22.02,
         "avg": 11.2,
         "last": 18
       }
@@ -753,7 +753,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "BAL",
         "pos": "WR",
-        "fpts": 22.56,
+        "fpts": 22.54,
         "avg": 12.78,
         "last": 8.4
       },
@@ -763,7 +763,7 @@ window.LEAGUE_ROSTERS = {
         "status": "OUT",
         "team_abbr": "NE",
         "pos": "QB",
-        "fpts": 17.97,
+        "fpts": 17.96,
         "avg": 18.22,
         "last": 0
       },
@@ -808,7 +808,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "SF",
         "pos": "RB",
-        "fpts": 41.09,
+        "fpts": 41.08,
         "avg": 19.27,
         "last": 7.2
       },
@@ -838,7 +838,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "DAL",
         "pos": "WR",
-        "fpts": 25.47,
+        "fpts": 26.94,
         "avg": 13.85,
         "last": 26.3
       },
@@ -868,7 +868,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "DAL",
         "pos": "RB",
-        "fpts": 35.37,
+        "fpts": 29.78,
         "avg": 15.3,
         "last": 5.4
       },
@@ -897,7 +897,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "WSH",
         "pos": "D/ST",
-        "fpts": 9.78,
+        "fpts": 9.84,
         "avg": 6,
         "last": 9
       },
@@ -907,7 +907,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "MIN",
         "pos": "K",
-        "fpts": 17.16,
+        "fpts": 17.15,
         "avg": 9.33,
         "last": 6
       }
@@ -919,7 +919,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "WSH",
         "pos": "QB",
-        "fpts": 34.08,
+        "fpts": 33.52,
         "avg": 15.57,
         "last": 13.42
       },
@@ -959,7 +959,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "NYJ",
         "pos": "WR",
-        "fpts": 22,
+        "fpts": 22.98,
         "avg": 11.71,
         "last": 22.1
       },
@@ -981,7 +981,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "ARI",
         "pos": "RB",
-        "fpts": 21.29,
+        "fpts": 21.28,
         "avg": 8.6,
         "last": 12.3
       }
@@ -1016,7 +1016,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "GB",
     "pos": "RB",
-    "fpts": 28.46,
+    "fpts": 28.45,
     "avg": 12.24,
     "last": 4.6
   },
@@ -1026,7 +1026,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "LAC",
     "pos": "RB",
-    "fpts": 22.96,
+    "fpts": 22.95,
     "avg": 9.47,
     "last": 9.8
   },
@@ -1036,7 +1036,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "IND",
     "pos": "TE",
-    "fpts": 15.27,
+    "fpts": 15.31,
     "avg": 8.44,
     "last": 17.8
   },
@@ -1046,7 +1046,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "NYG",
     "pos": "RB",
-    "fpts": 22.7,
+    "fpts": 22.53,
     "avg": 10.51,
     "last": 18.7
   },
@@ -1056,7 +1056,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "CLE",
     "pos": "RB",
-    "fpts": 21.59,
+    "fpts": 21.58,
     "avg": 9.77,
     "last": 4.5
   },
@@ -1066,7 +1066,7 @@ window.FREE_AGENTS = [
     "status": "OUT",
     "team_abbr": "SEA",
     "pos": "RB",
-    "fpts": 30.63,
+    "fpts": 28.46,
     "avg": 11.43,
     "last": 0
   },
@@ -1086,7 +1086,7 @@ window.FREE_AGENTS = [
     "status": "IR",
     "team_abbr": "LAR",
     "pos": "WR",
-    "fpts": 19.4,
+    "fpts": 0,
     "avg": 14.5,
     "last": 0
   },
@@ -1116,7 +1116,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "WSH",
     "pos": "WR",
-    "fpts": 16.54,
+    "fpts": 16.31,
     "avg": 9.4,
     "last": 1.2
   },
@@ -1145,7 +1145,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "MIA",
     "pos": "RB",
-    "fpts": 21.83,
+    "fpts": 22.1,
     "avg": 10.08,
     "last": 14.3
   },
@@ -1155,7 +1155,7 @@ window.FREE_AGENTS = [
     "status": "OUT",
     "team_abbr": "SF",
     "pos": "WR",
-    "fpts": 23.69,
+    "fpts": 23.68,
     "avg": 11.56,
     "last": 0
   },
@@ -1184,7 +1184,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "JAX",
     "pos": "WR",
-    "fpts": 16.41,
+    "fpts": 17.13,
     "avg": 8.85,
     "last": 13.6
   },
@@ -1194,7 +1194,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "CLE",
     "pos": "WR",
-    "fpts": 16.31,
+    "fpts": 16.32,
     "avg": 8.39,
     "last": 4
   },
@@ -1254,7 +1254,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "WSH",
     "pos": "RB",
-    "fpts": 24.57,
+    "fpts": 24.3,
     "avg": 10.84,
     "last": 20.7
   },
@@ -1284,7 +1284,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "TEN",
     "pos": "QB",
-    "fpts": 27.75,
+    "fpts": 27.74,
     "avg": 16.08,
     "last": 8.5
   },
@@ -1303,7 +1303,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "TB",
     "pos": "D/ST",
-    "fpts": 12.04,
+    "fpts": 12.16,
     "avg": 8.33,
     "last": 12
   },
@@ -1313,7 +1313,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "NYJ",
     "pos": "RB",
-    "fpts": 19.76,
+    "fpts": 20.07,
     "avg": 10.92,
     "last": 19.5
   },
@@ -1333,7 +1333,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "LAR",
     "pos": "QB",
-    "fpts": 22.28,
+    "fpts": 22.27,
     "avg": 13.34,
     "last": 3.64
   },
@@ -1363,7 +1363,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "MIN",
     "pos": "QB",
-    "fpts": 26.8,
+    "fpts": 26.79,
     "avg": 16.42,
     "last": 13.34
   },
@@ -1382,7 +1382,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "HOU",
     "pos": "RB",
-    "fpts": 19.56,
+    "fpts": 19.55,
     "avg": 7.36,
     "last": 8.9
   },
@@ -1411,7 +1411,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "KC",
     "pos": "D/ST",
-    "fpts": 15.56,
+    "fpts": 15.68,
     "avg": 7.33,
     "last": 14
   },
@@ -1420,7 +1420,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "CLE",
     "pos": "D/ST",
-    "fpts": 11.45,
+    "fpts": 11.41,
     "avg": 7.13,
     "last": 17
   },
@@ -1429,7 +1429,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "DET",
     "pos": "D/ST",
-    "fpts": 11.65,
+    "fpts": 11.9,
     "avg": 6.43,
     "last": 19
   },
@@ -1438,7 +1438,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "JAX",
     "pos": "D/ST",
-    "fpts": 16.46,
+    "fpts": 14.7,
     "avg": 7.07,
     "last": 5
   },
@@ -1448,7 +1448,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "MIN",
     "pos": "RB",
-    "fpts": 15.96,
+    "fpts": 15.95,
     "avg": 7.44,
     "last": 7.5
   },
@@ -1468,7 +1468,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "SEA",
     "pos": "RB",
-    "fpts": 13.73,
+    "fpts": 15.86,
     "avg": 9.39,
     "last": 12.9
   },
@@ -1478,7 +1478,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "PIT",
     "pos": "RB",
-    "fpts": 15.31,
+    "fpts": 15.3,
     "avg": 5.46,
     "last": 3.6
   },
@@ -1567,7 +1567,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "CHI",
     "pos": "D/ST",
-    "fpts": 9.58,
+    "fpts": 9.7,
     "avg": 6.87,
     "last": 8
   },
@@ -1586,7 +1586,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "BUF",
     "pos": "D/ST",
-    "fpts": 13.65,
+    "fpts": 12.13,
     "avg": 4.4,
     "last": 1
   },
@@ -1596,7 +1596,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "WSH",
     "pos": "TE",
-    "fpts": 9.04,
+    "fpts": 8.92,
     "avg": 4.7,
     "last": 3.6
   },
@@ -1626,7 +1626,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "IND",
     "pos": "QB",
-    "fpts": 29.22,
+    "fpts": 29.18,
     "avg": 11.02,
     "last": 16.42
   },
@@ -1646,7 +1646,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "JAX",
     "pos": "RB",
-    "fpts": 11.17,
+    "fpts": 14.25,
     "avg": 6.48,
     "last": 9.4
   },
@@ -1656,7 +1656,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "BAL",
     "pos": "RB",
-    "fpts": 19.63,
+    "fpts": 20.25,
     "avg": 8.31,
     "last": 16.8
   },
@@ -1666,7 +1666,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "BAL",
     "pos": "TE",
-    "fpts": 7.43,
+    "fpts": 8.06,
     "avg": 4.79,
     "last": 6.4
   },
@@ -1686,7 +1686,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "LAC",
     "pos": "QB",
-    "fpts": 26.93,
+    "fpts": 26.92,
     "avg": 14.23,
     "last": 19.92
   },
@@ -1696,7 +1696,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "NO",
     "pos": "WR",
-    "fpts": 15.3,
+    "fpts": 15.29,
     "avg": 6.95,
     "last": 11.6
   },
@@ -1716,7 +1716,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "PHI",
     "pos": "WR",
-    "fpts": 11.44,
+    "fpts": 11.45,
     "avg": 6.25,
     "last": 5.4
   },
@@ -1766,7 +1766,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "JAX",
     "pos": "TE",
-    "fpts": 9.83,
+    "fpts": 9.77,
     "avg": 6.06,
     "last": 6
   },
@@ -1776,7 +1776,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "CIN",
     "pos": "RB",
-    "fpts": 13.76,
+    "fpts": 16.13,
     "avg": 7.46,
     "last": 30.1
   },
@@ -1806,7 +1806,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "WSH",
     "pos": "RB",
-    "fpts": 6.06,
+    "fpts": 6,
     "avg": 5.61,
     "last": 2.7
   },
@@ -1825,7 +1825,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "GB",
     "pos": "D/ST",
-    "fpts": 8.16,
+    "fpts": 8.28,
     "avg": 6.67,
     "last": 7
   },
@@ -1855,7 +1855,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "NYJ",
     "pos": "WR",
-    "fpts": 9.58,
+    "fpts": 9.98,
     "avg": 7.13,
     "last": 0
   },
@@ -1875,7 +1875,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "TB",
     "pos": "QB",
-    "fpts": 28.8,
+    "fpts": 28.79,
     "avg": 12.54,
     "last": 14.08
   },
@@ -1895,7 +1895,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "NO",
     "pos": "RB",
-    "fpts": 4.62,
+    "fpts": 4.63,
     "avg": 6.99,
     "last": 9.8
   },
@@ -1904,7 +1904,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "PHI",
     "pos": "D/ST",
-    "fpts": 6.94,
+    "fpts": 6.91,
     "avg": 3.4,
     "last": 3
   },
@@ -1964,7 +1964,7 @@ window.FREE_AGENTS = [
     "status": "Q",
     "team_abbr": "JAX",
     "pos": "WR",
-    "fpts": 7.79,
+    "fpts": 7.84,
     "avg": 3.14,
     "last": 3
   },
@@ -1974,7 +1974,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "SF",
     "pos": "K",
-    "fpts": 18.22,
+    "fpts": 18.23,
     "avg": 7.07,
     "last": 12
   }
