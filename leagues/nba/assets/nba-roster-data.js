@@ -23,8 +23,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "MIA",
         "pos": "PG",
         "fpts": 1840.5,
-        "avg": 40.36,
-        "last": 26.5
+        "avg": 40.29,
+        "last": 38
       },
       {
         "name": "VJ Edgecombe",
@@ -33,8 +33,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "PHI",
         "pos": "SG",
         "fpts": 2402.25,
-        "avg": 37.02,
-        "last": 38.75
+        "avg": 37.57,
+        "last": 54.5
       },
       {
         "name": "Cooper Flagg",
@@ -43,8 +43,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "DAL",
         "pos": "SF, PF",
         "fpts": 3438,
-        "avg": 66.52,
-        "last": 93.5
+        "avg": 68.1,
+        "last": 114
       },
       {
         "name": "Pascal Siakam",
@@ -53,28 +53,28 @@ window.NBA_ROSTERS = {
         "team_abbr": "IND",
         "pos": "PF",
         "fpts": 3134.25,
-        "avg": 43.23,
-        "last": 0
+        "avg": 43.5,
+        "last": 51.75
       },
       {
         "name": "Donovan Clingan",
         "espn": "5105565",
-        "status": "DTD",
+        "status": null,
         "team_abbr": "POR",
         "pos": "C",
         "fpts": 1970.25,
-        "avg": 40.28,
-        "last": 34.75
+        "avg": 40.46,
+        "last": 46.25
       },
       {
         "name": "Luka Doncic",
         "espn": "3945274",
-        "status": "DTD",
+        "status": null,
         "team_abbr": "LAL",
         "pos": "PG",
         "fpts": 4329.5,
-        "avg": 69.55,
-        "last": 0
+        "avg": 70.19,
+        "last": 86.25
       },
       {
         "name": "Amen Thompson",
@@ -83,8 +83,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "HOU",
         "pos": "SF, SG",
         "fpts": 3078.5,
-        "avg": 40.04,
-        "last": 30.75
+        "avg": 40.22,
+        "last": 45.5
       },
       {
         "name": "Alperen Sengun",
@@ -93,8 +93,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "HOU",
         "pos": "C",
         "fpts": 2989.75,
-        "avg": 59.19,
-        "last": 83
+        "avg": 59.03,
+        "last": 54.75
       },
       {
         "name": "Kel'el Ware",
@@ -103,8 +103,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "MIL",
         "pos": "C",
         "fpts": 2295,
-        "avg": 32.3,
-        "last": 24.5
+        "avg": 32.53,
+        "last": 40
       }
     ],
     "bench": [
@@ -170,8 +170,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "PHI",
         "pos": "PG, SG",
         "fpts": 3552,
-        "avg": 50.12,
-        "last": 97.25
+        "avg": 50.31,
+        "last": 56.25
       },
       {
         "name": "Devin Vassell",
@@ -180,8 +180,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "SA",
         "pos": "SG, SF",
         "fpts": 1917.75,
-        "avg": 31.83,
-        "last": 35.75
+        "avg": 31.72,
+        "last": 28.25
       },
       {
         "name": "Ausar Thompson",
@@ -210,8 +210,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "ORL",
         "pos": "C",
         "fpts": 1442.25,
-        "avg": 32.28,
-        "last": 47
+        "avg": 31.67,
+        "last": 13.25
       },
       {
         "name": "James Harden",
@@ -230,18 +230,18 @@ window.NBA_ROSTERS = {
         "team_abbr": "MIA",
         "pos": "PF, C",
         "fpts": 4028,
-        "avg": 65.68,
-        "last": 57.25
+        "avg": 64.09,
+        "last": 16.25
       },
       {
         "name": "Joel Embiid",
         "espn": "3059318",
-        "status": "DTD",
+        "status": null,
         "team_abbr": "PHI",
         "pos": "C",
         "fpts": 2581.5,
-        "avg": 44.28,
-        "last": 23.75
+        "avg": 44.11,
+        "last": 40.25
       },
       {
         "name": "Brook Lopez",
@@ -250,8 +250,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "LAC",
         "pos": "C",
         "fpts": 1823,
-        "avg": 31.23,
-        "last": 49.75
+        "avg": 30.75,
+        "last": 16
       }
     ],
     "bench": [
@@ -338,8 +338,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "SA",
         "pos": "PG, SG",
         "fpts": 2727,
-        "avg": 41.82,
-        "last": 39.25
+        "avg": 42.23,
+        "last": 55.75
       },
       {
         "name": "Desmond Bane",
@@ -348,8 +348,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "ORL",
         "pos": "SG, SF",
         "fpts": 2922,
-        "avg": 38.73,
-        "last": 39.75
+        "avg": 37.31,
+        "last": -5.25
       },
       {
         "name": "Caleb Wilson",
@@ -358,8 +358,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "CHI",
         "pos": "SF",
         "fpts": 2232.25,
-        "avg": 36.84,
-        "last": 20.25
+        "avg": 35.48,
+        "last": 20.5
       },
       {
         "name": "Cameron Boozer",
@@ -368,8 +368,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "MEM",
         "pos": "PF",
         "fpts": 2236.75,
-        "avg": 36.63,
-        "last": 18
+        "avg": 35.4,
+        "last": 11
       },
       {
         "name": "Ivica Zubac",
@@ -378,8 +378,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "IND",
         "pos": "C",
         "fpts": 2112.5,
-        "avg": 31.89,
-        "last": 27.5
+        "avg": 31.51,
+        "last": 21.25
       },
       {
         "name": "Zach LaVine",
@@ -388,8 +388,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "SAC",
         "pos": "SG, SF",
         "fpts": 2146.75,
-        "avg": 38.28,
-        "last": 39.25
+        "avg": 36.95,
+        "last": 6.25
       },
       {
         "name": "Deni Avdija",
@@ -398,8 +398,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "POR",
         "pos": "SF, PF",
         "fpts": 3002.25,
-        "avg": 46.93,
-        "last": 15
+        "avg": 47.85,
+        "last": 75.75
       },
       {
         "name": "Scottie Barnes",
@@ -506,18 +506,18 @@ window.NBA_ROSTERS = {
         "team_abbr": "OKC",
         "pos": "PG",
         "fpts": 4891.5,
-        "avg": 58.87,
-        "last": 0
+        "avg": 60.23,
+        "last": 101
       },
       {
         "name": "Jaylen Brown",
         "espn": "3917376",
-        "status": "OUT",
+        "status": "DTD",
         "team_abbr": "PHI",
         "pos": "SF, SG",
         "fpts": 2933.5,
         "avg": 39.8,
-        "last": 24.25
+        "last": 0
       },
       {
         "name": "Matas Buzelis",
@@ -526,8 +526,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "CHI",
         "pos": "SF, PF",
         "fpts": 2367,
-        "avg": 31.44,
-        "last": 40.5
+        "avg": 31.46,
+        "last": 32
       },
       {
         "name": "Julius Randle",
@@ -536,8 +536,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "BKN",
         "pos": "PF",
         "fpts": 2666.5,
-        "avg": 42.17,
-        "last": 32.5
+        "avg": 42.45,
+        "last": 51.5
       },
       {
         "name": "Karl-Anthony Towns",
@@ -566,8 +566,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "MIA",
         "pos": "C, PF",
         "fpts": 2674.75,
-        "avg": 48.28,
-        "last": 66.75
+        "avg": 47.89,
+        "last": 35.5
       },
       {
         "name": "Jalen Brunson",
@@ -586,8 +586,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "LAL",
         "pos": "SG, PG",
         "fpts": 3188.75,
-        "avg": 47.9,
-        "last": 79
+        "avg": 47.59,
+        "last": 39.5
       }
     ],
     "bench": [
@@ -608,8 +608,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "ATL",
         "pos": "C",
         "fpts": 2315.75,
-        "avg": 38.99,
-        "last": 33.75
+        "avg": 38.56,
+        "last": 25.25
       },
       {
         "name": "Aaron Gordon",
@@ -618,8 +618,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "LAC",
         "pos": "PF",
         "fpts": 2102,
-        "avg": 24.94,
-        "last": 25.25
+        "avg": 25.42,
+        "last": 38.5
       },
       {
         "name": "Aaron Wiggins",
@@ -653,8 +653,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "MIL",
         "pos": "SG, PG",
         "fpts": 2766,
-        "avg": 39.23,
-        "last": 20
+        "avg": 39.41,
+        "last": 44.25
       },
       {
         "name": "Cedric Coward",
@@ -663,18 +663,18 @@ window.NBA_ROSTERS = {
         "team_abbr": "MEM",
         "pos": "SF, SG",
         "fpts": 1971.5,
-        "avg": 40.39,
-        "last": 20.25
+        "avg": 40.48,
+        "last": 43.5
       },
       {
         "name": "LeBron James",
         "espn": "1966",
-        "status": "DTD",
+        "status": null,
         "team_abbr": "PHI",
         "pos": "SF, PF",
         "fpts": 2821.25,
-        "avg": 46.6,
-        "last": 0
+        "avg": 47.36,
+        "last": 65.5
       },
       {
         "name": "Toumani Camara",
@@ -683,18 +683,18 @@ window.NBA_ROSTERS = {
         "team_abbr": "POR",
         "pos": "PF, SF",
         "fpts": 1650.25,
-        "avg": 29.55,
-        "last": 46.5
+        "avg": 29.36,
+        "last": 23
       },
       {
         "name": "Victor Wembanyama",
         "espn": "5104157",
-        "status": "DTD",
+        "status": null,
         "team_abbr": "SA",
         "pos": "C",
         "fpts": 4065,
-        "avg": 79.46,
-        "last": 0
+        "avg": 79.17,
+        "last": 70.5
       },
       {
         "name": "Cam Spencer",
@@ -703,8 +703,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "MEM",
         "pos": "SG, PG",
         "fpts": null,
-        "avg": 37.72,
-        "last": 26
+        "avg": 37.64,
+        "last": 34.75
       },
       {
         "name": "Jabari Smith Jr.",
@@ -713,13 +713,13 @@ window.NBA_ROSTERS = {
         "team_abbr": "HOU",
         "pos": "PF, C",
         "fpts": 1850.25,
-        "avg": 34.31,
-        "last": 25
+        "avg": 34,
+        "last": 24.75
       },
       {
         "name": "Stephen Curry",
         "espn": "3975",
-        "status": "DTD",
+        "status": "OUT",
         "team_abbr": "GS",
         "pos": "PG",
         "fpts": 2774,
@@ -733,8 +733,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "BKN",
         "pos": "C",
         "fpts": 1552.25,
-        "avg": 35.27,
-        "last": 40.25
+        "avg": 35.04,
+        "last": 28
       }
     ],
     "bench": [
@@ -821,8 +821,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "ATL",
         "pos": "SG, PG",
         "fpts": 2905.75,
-        "avg": 36.49,
-        "last": -4.25
+        "avg": 36.89,
+        "last": 49.25
       },
       {
         "name": "Dyson Daniels",
@@ -831,8 +831,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "ATL",
         "pos": "SG, PG",
         "fpts": 2519.75,
-        "avg": 42.99,
-        "last": 37
+        "avg": 44.2,
+        "last": 81.75
       },
       {
         "name": "Kevin Durant",
@@ -841,8 +841,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "HOU",
         "pos": "PF, SF",
         "fpts": 3356.5,
-        "avg": 42.75,
-        "last": 32
+        "avg": 42.42,
+        "last": 32.25
       },
       {
         "name": "Moussa Diabate",
@@ -851,8 +851,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "CHA",
         "pos": "PF, C",
         "fpts": 1330,
-        "avg": 35.64,
-        "last": 0
+        "avg": 35.67,
+        "last": 36.5
       },
       {
         "name": "Walker Kessler",
@@ -861,8 +861,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "LAL",
         "pos": "C",
         "fpts": 2000.5,
-        "avg": 43.94,
-        "last": 36
+        "avg": 44.13,
+        "last": 49.75
       },
       {
         "name": "Dylan Harper",
@@ -871,8 +871,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "SA",
         "pos": "PG, SG",
         "fpts": 2392.75,
-        "avg": 40.96,
-        "last": 68.5
+        "avg": 41.4,
+        "last": 53.25
       },
       {
         "name": "Domantas Sabonis",
@@ -881,8 +881,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "SAC",
         "pos": "C, PF",
         "fpts": 2825.75,
-        "avg": 41.79,
-        "last": 77.5
+        "avg": 40.7,
+        "last": 9
       },
       {
         "name": "Nikola Jokic",
@@ -901,8 +901,8 @@ window.NBA_ROSTERS = {
         "team_abbr": "SAC",
         "pos": "PG",
         "fpts": 2779.5,
-        "avg": 45.2,
-        "last": 61.25
+        "avg": 44.43,
+        "last": 21.25
       }
     ],
     "bench": [
@@ -980,8 +980,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "CHI",
     "pos": "PG, SG",
     "fpts": 2938.5,
-    "avg": 34.97,
-    "last": 27.25
+    "avg": 35.53,
+    "last": 52
   },
   {
     "name": "Kyrie Irving",
@@ -1000,8 +1000,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "CHA",
     "pos": "C, PF",
     "fpts": 2529,
-    "avg": 34.65,
-    "last": 0
+    "avg": 35.66,
+    "last": 66
   },
   {
     "name": "Darius Garland",
@@ -1020,8 +1020,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "POR",
     "pos": "PG",
     "fpts": 2476.25,
-    "avg": 39.19,
-    "last": 40
+    "avg": 38.35,
+    "last": 25
   },
   {
     "name": "Brandon Miller",
@@ -1030,8 +1030,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "CHA",
     "pos": "SF, SG",
     "fpts": 2643,
-    "avg": 35.26,
-    "last": 61
+    "avg": 35.31,
+    "last": 36.75
   },
   {
     "name": "Damian Lillard",
@@ -1040,8 +1040,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "POR",
     "pos": "PG",
     "fpts": 2722.75,
-    "avg": 37.26,
-    "last": 0
+    "avg": 37.96,
+    "last": 50.5
   },
   {
     "name": "Ty Jerome",
@@ -1054,16 +1054,6 @@ window.NBA_FREE_AGENTS = [
     "last": 0
   },
   {
-    "name": "Trey Murphy III",
-    "espn": "4397688",
-    "status": null,
-    "team_abbr": "BKN",
-    "pos": "SF, SG",
-    "fpts": 2576.75,
-    "avg": 36.47,
-    "last": 10.75
-  },
-  {
     "name": "Lauri Markkanen",
     "espn": "4066336",
     "status": null,
@@ -1072,6 +1062,16 @@ window.NBA_FREE_AGENTS = [
     "fpts": 2133.25,
     "avg": 36.62,
     "last": 59
+  },
+  {
+    "name": "Trey Murphy III",
+    "espn": "4397688",
+    "status": null,
+    "team_abbr": "BKN",
+    "pos": "SF, SG",
+    "fpts": 2576.75,
+    "avg": 35.85,
+    "last": 21.75
   },
   {
     "name": "Mikal Bridges",
@@ -1094,14 +1094,24 @@ window.NBA_FREE_AGENTS = [
     "last": 0
   },
   {
+    "name": "Alex Sarr",
+    "espn": "5160992",
+    "status": null,
+    "team_abbr": "WSH",
+    "pos": "C, PF",
+    "fpts": 2294.25,
+    "avg": 30.71,
+    "last": 18.5
+  },
+  {
     "name": "Norman Powell",
     "espn": "2595516",
     "status": null,
     "team_abbr": "CHI",
     "pos": "SG, SF",
     "fpts": 2787.5,
-    "avg": 34.92,
-    "last": 35
+    "avg": 34.42,
+    "last": 24
   },
   {
     "name": "Kon Knueppel",
@@ -1114,24 +1124,14 @@ window.NBA_FREE_AGENTS = [
     "last": 0
   },
   {
-    "name": "Alex Sarr",
-    "espn": "5160992",
-    "status": null,
-    "team_abbr": "WSH",
-    "pos": "C, PF",
-    "fpts": 2294.25,
-    "avg": 30.71,
-    "last": 18.5
-  },
-  {
     "name": "Fred VanVleet",
     "espn": "2991230",
     "status": null,
     "team_abbr": "HOU",
     "pos": "PG, SG",
     "fpts": 2308.25,
-    "avg": 33.69,
-    "last": 19
+    "avg": 33.01,
+    "last": 15.25
   },
   {
     "name": "Jeremiah Fears",
@@ -1170,18 +1170,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "LAC",
     "pos": "SF, PF",
     "fpts": 2774.25,
-    "avg": 30.18,
-    "last": 0
-  },
-  {
-    "name": "Darryn Peterson",
-    "espn": "5041955",
-    "status": "OUT",
-    "team_abbr": "UTAH",
-    "pos": "SG, PG",
-    "fpts": 2632.75,
-    "avg": 34.35,
-    "last": 0
+    "avg": 30.7,
+    "last": 38
   },
   {
     "name": "Josh Hart",
@@ -1194,6 +1184,16 @@ window.NBA_FREE_AGENTS = [
     "last": 27
   },
   {
+    "name": "Darryn Peterson",
+    "espn": "5041955",
+    "status": "OUT",
+    "team_abbr": "UTAH",
+    "pos": "SG, PG",
+    "fpts": 2632.75,
+    "avg": 34.35,
+    "last": 0
+  },
+  {
     "name": "Dejounte Murray",
     "espn": "3907497",
     "status": null,
@@ -1202,16 +1202,6 @@ window.NBA_FREE_AGENTS = [
     "fpts": 2323.25,
     "avg": 27.49,
     "last": 58
-  },
-  {
-    "name": "Anthony Black",
-    "espn": "4712849",
-    "status": null,
-    "team_abbr": "ORL",
-    "pos": "PG, SG",
-    "fpts": 2009.5,
-    "avg": 35.89,
-    "last": 48.5
   },
   {
     "name": "Payton Pritchard",
@@ -1224,14 +1214,24 @@ window.NBA_FREE_AGENTS = [
     "last": 59
   },
   {
+    "name": "Anthony Black",
+    "espn": "4712849",
+    "status": null,
+    "team_abbr": "ORL",
+    "pos": "PG, SG",
+    "fpts": 2009.5,
+    "avg": 34.95,
+    "last": 9.5
+  },
+  {
     "name": "Andrew Nembhard",
     "espn": "4395712",
     "status": null,
     "team_abbr": "IND",
     "pos": "PG, SG",
     "fpts": 2094.75,
-    "avg": 30.7,
-    "last": -1.75
+    "avg": 30.63,
+    "last": 28.75
   },
   {
     "name": "Coby White",
@@ -1280,8 +1280,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "OKC",
     "pos": "C",
     "fpts": 1601.25,
-    "avg": 33.18,
-    "last": 0
+    "avg": 33.83,
+    "last": 52.75
   },
   {
     "name": "Jared McCain",
@@ -1290,8 +1290,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "OKC",
     "pos": "SG, PG",
     "fpts": 1726.75,
-    "avg": 29.68,
-    "last": 55.5
+    "avg": 29.4,
+    "last": 20.5
   },
   {
     "name": "CJ McCollum",
@@ -1300,18 +1300,18 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "ATL",
     "pos": "SG, PG",
     "fpts": 2244.5,
-    "avg": 31.95,
-    "last": 0
+    "avg": 29.9,
+    "last": 1.25
   },
   {
     "name": "Ryan Rollins",
     "espn": "4591725",
-    "status": "OUT",
+    "status": "DTD",
     "team_abbr": "MIL",
     "pos": "SG, PG",
     "fpts": 2253.25,
     "avg": 29.52,
-    "last": 13
+    "last": 0
   },
   {
     "name": "Daniel Gafford",
@@ -1320,8 +1320,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "DAL",
     "pos": "C",
     "fpts": 1841.5,
-    "avg": 33.89,
-    "last": 28.75
+    "avg": 33.1,
+    "last": 9.5
   },
   {
     "name": "Aday Mara",
@@ -1330,8 +1330,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "OKC",
     "pos": "C",
     "fpts": null,
-    "avg": 35.72,
-    "last": 31.25
+    "avg": 36,
+    "last": 43.5
   },
   {
     "name": "Jrue Holiday",
@@ -1340,8 +1340,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "POR",
     "pos": "PG, SG",
     "fpts": 1866.75,
-    "avg": 33.6,
-    "last": 33.5
+    "avg": 34.1,
+    "last": 47.5
   },
   {
     "name": "Christian Braun",
@@ -1354,24 +1354,24 @@ window.NBA_FREE_AGENTS = [
     "last": 44.5
   },
   {
-    "name": "Jalen Suggs",
-    "espn": "4432165",
-    "status": null,
-    "team_abbr": "ORL",
-    "pos": "PG, SG",
-    "fpts": 1705.5,
-    "avg": 31.55,
-    "last": 28.75
-  },
-  {
     "name": "Reed Sheppard",
     "espn": "4711272",
     "status": null,
     "team_abbr": "HOU",
     "pos": "SG, PG",
     "fpts": 2326,
-    "avg": 20.96,
-    "last": 2.25
+    "avg": 22.02,
+    "last": 51.5
+  },
+  {
+    "name": "Jalen Suggs",
+    "espn": "4432165",
+    "status": null,
+    "team_abbr": "ORL",
+    "pos": "PG, SG",
+    "fpts": 1705.5,
+    "avg": 31.23,
+    "last": 23.75
   },
   {
     "name": "Tobias Harris",
@@ -1380,8 +1380,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "SA",
     "pos": "PF, SF",
     "fpts": 2093.25,
-    "avg": 27.75,
-    "last": 28.5
+    "avg": 27.31,
+    "last": 24.25
   },
   {
     "name": "Jaime Jaquez Jr.",
@@ -1420,8 +1420,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "SA",
     "pos": "SF, PF",
     "fpts": 1722.75,
-    "avg": 25.58,
-    "last": 28.25
+    "avg": 25.59,
+    "last": 26
   },
   {
     "name": "Saddiq Bey",
@@ -1450,8 +1450,18 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "MEM",
     "pos": "C",
     "fpts": 1722,
-    "avg": 25.71,
-    "last": 45.75
+    "avg": 25.53,
+    "last": 20.25
+  },
+  {
+    "name": "Nic Claxton",
+    "espn": "4278067",
+    "status": null,
+    "team_abbr": "CHI",
+    "pos": "C",
+    "fpts": 1934.5,
+    "avg": 25.9,
+    "last": 34.75
   },
   {
     "name": "Quentin Grimes",
@@ -1460,8 +1470,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "LAL",
     "pos": "SG, SF",
     "fpts": 2101.5,
-    "avg": 26.33,
-    "last": 42.75
+    "avg": 26.91,
+    "last": 44.25
   },
   {
     "name": "Andrew Wiggins",
@@ -1470,8 +1480,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "MIA",
     "pos": "SF, PF",
     "fpts": 2171,
-    "avg": 19.01,
-    "last": 10.5
+    "avg": 18.44,
+    "last": 1.5
   },
   {
     "name": "Klay Thompson",
@@ -1480,8 +1490,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "MIA",
     "pos": "SG, SF",
     "fpts": 1418.25,
-    "avg": 27.51,
-    "last": 23
+    "avg": 27.64,
+    "last": 31.75
   },
   {
     "name": "Collin Gillespie",
@@ -1492,16 +1502,6 @@ window.NBA_FREE_AGENTS = [
     "fpts": 2024,
     "avg": 27.45,
     "last": 20
-  },
-  {
-    "name": "Nic Claxton",
-    "espn": "4278067",
-    "status": null,
-    "team_abbr": "CHI",
-    "pos": "C",
-    "fpts": 1934.5,
-    "avg": 25.48,
-    "last": 44
   },
   {
     "name": "Peyton Watson",
@@ -1520,8 +1520,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "ORL",
     "pos": "C",
     "fpts": 1969.5,
-    "avg": 15.73,
-    "last": 20.25
+    "avg": 16.34,
+    "last": 33.5
   },
   {
     "name": "Kevin Porter Jr.",
@@ -1530,18 +1530,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "ORL",
     "pos": "SG, PG",
     "fpts": 1555.75,
-    "avg": 23.19,
-    "last": 64.75
-  },
-  {
-    "name": "Jalen Williams",
-    "espn": "4593803",
-    "status": "OUT",
-    "team_abbr": "OKC",
-    "pos": "PF, SF",
-    "fpts": 655,
-    "avg": 29,
-    "last": 0
+    "avg": 23.94,
+    "last": 33
   },
   {
     "name": "Neemias Queta",
@@ -1554,6 +1544,16 @@ window.NBA_FREE_AGENTS = [
     "last": 41.5
   },
   {
+    "name": "Jalen Williams",
+    "espn": "4593803",
+    "status": "OUT",
+    "team_abbr": "OKC",
+    "pos": "PF, SF",
+    "fpts": 655,
+    "avg": 29,
+    "last": 0
+  },
+  {
     "name": "Myles Turner",
     "espn": "3133628",
     "status": "OUT",
@@ -1562,16 +1562,6 @@ window.NBA_FREE_AGENTS = [
     "fpts": 1529.5,
     "avg": 27.38,
     "last": 0
-  },
-  {
-    "name": "Tari Eason",
-    "espn": "4433192",
-    "status": "DTD",
-    "team_abbr": "HOU",
-    "pos": "SF, PF",
-    "fpts": 1337.75,
-    "avg": 29.92,
-    "last": 36.75
   },
   {
     "name": "Duncan Robinson",
@@ -1591,6 +1581,16 @@ window.NBA_FREE_AGENTS = [
     "pos": "SF, SG",
     "fpts": 1731.5,
     "avg": null,
+    "last": 0
+  },
+  {
+    "name": "Tari Eason",
+    "espn": "4433192",
+    "status": "DTD",
+    "team_abbr": "HOU",
+    "pos": "SF, PF",
+    "fpts": 1337.75,
+    "avg": 29.92,
     "last": 0
   },
   {
@@ -1624,16 +1624,6 @@ window.NBA_FREE_AGENTS = [
     "last": 0
   },
   {
-    "name": "Jusuf Nurkic",
-    "espn": "3102530",
-    "status": "DTD",
-    "team_abbr": "UTAH",
-    "pos": "C",
-    "fpts": 1499,
-    "avg": 31.15,
-    "last": 0
-  },
-  {
     "name": "Paul Reed",
     "espn": "4278562",
     "status": null,
@@ -1644,14 +1634,24 @@ window.NBA_FREE_AGENTS = [
     "last": 54
   },
   {
+    "name": "Jusuf Nurkic",
+    "espn": "3102530",
+    "status": "OUT",
+    "team_abbr": "UTAH",
+    "pos": "C",
+    "fpts": 1499,
+    "avg": 31.15,
+    "last": 0
+  },
+  {
     "name": "Egor Demin",
     "espn": "5175643",
     "status": null,
     "team_abbr": "BKN",
     "pos": "PG, SG",
     "fpts": 2130,
-    "avg": 20.57,
-    "last": 17.25
+    "avg": 20.28,
+    "last": 13
   },
   {
     "name": "Ajay Mitchell",
@@ -1690,8 +1690,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "MIL",
     "pos": "SG",
     "fpts": 1766.5,
-    "avg": 29.05,
-    "last": 28
+    "avg": 29.91,
+    "last": 58.25
   },
   {
     "name": "Mikel Brown Jr.",
@@ -1700,8 +1700,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "BKN",
     "pos": "PG",
     "fpts": 2079.75,
-    "avg": 27.56,
-    "last": 22.75
+    "avg": 27.03,
+    "last": 12.5
   },
   {
     "name": "Grayson Allen",
@@ -1710,18 +1710,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "CHA",
     "pos": "SG, PG",
     "fpts": 1748.75,
-    "avg": 30.1,
-    "last": 39.25
-  },
-  {
-    "name": "Kelly Oubre Jr.",
-    "espn": "3133603",
-    "status": null,
-    "team_abbr": "IND",
-    "pos": "SF, SG",
-    "fpts": 1541.25,
-    "avg": 28.8,
-    "last": 19
+    "avg": 29.98,
+    "last": 27
   },
   {
     "name": "Isaiah Joe",
@@ -1732,6 +1722,16 @@ window.NBA_FREE_AGENTS = [
     "fpts": 1486.25,
     "avg": 31.18,
     "last": 35.5
+  },
+  {
+    "name": "Kelly Oubre Jr.",
+    "espn": "3133603",
+    "status": null,
+    "team_abbr": "IND",
+    "pos": "SF, SG",
+    "fpts": 1541.25,
+    "avg": 29.31,
+    "last": 44.5
   },
   {
     "name": "Draymond Green",
@@ -1750,8 +1750,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "ATL",
     "pos": "SG, PG",
     "fpts": 1761.75,
-    "avg": 24.49,
-    "last": 31.25
+    "avg": 25.46,
+    "last": 51.5
   },
   {
     "name": "Tre Jones",
@@ -1760,8 +1760,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "CHI",
     "pos": "PG",
     "fpts": 1877.75,
-    "avg": 30.94,
-    "last": 34.75
+    "avg": 30.8,
+    "last": 26.75
   },
   {
     "name": "Kris Dunn",
@@ -1780,8 +1780,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "LAL",
     "pos": "SG, PG",
     "fpts": 2272.75,
-    "avg": 19.05,
-    "last": 14.25
+    "avg": 19.13,
+    "last": 21.5
   },
   {
     "name": "Aaron Nesmith",
@@ -1790,8 +1790,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "IND",
     "pos": "SF, SG",
     "fpts": 1582.25,
-    "avg": 26.56,
-    "last": 0
+    "avg": 27.12,
+    "last": 42.75
   },
   {
     "name": "Donte DiVincenzo",
@@ -1820,8 +1820,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "SAC",
     "pos": "SF, PF",
     "fpts": 1624.25,
-    "avg": 27.27,
-    "last": 21
+    "avg": 26.27,
+    "last": -1.75
   },
   {
     "name": "Tristan da Silva",
@@ -1830,8 +1830,18 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "ORL",
     "pos": "SF, PF",
     "fpts": 1272.25,
-    "avg": 27.52,
-    "last": 33
+    "avg": 27.16,
+    "last": 16.75
+  },
+  {
+    "name": "Alex Caruso",
+    "espn": "2991350",
+    "status": null,
+    "team_abbr": "OKC",
+    "pos": "SG, PG",
+    "fpts": 1585.25,
+    "avg": 26.32,
+    "last": 49.5
   },
   {
     "name": "Cameron Johnson",
@@ -1844,24 +1854,14 @@ window.NBA_FREE_AGENTS = [
     "last": -11.25
   },
   {
-    "name": "Alex Caruso",
-    "espn": "2991350",
-    "status": null,
-    "team_abbr": "OKC",
-    "pos": "SG, PG",
-    "fpts": 1585.25,
-    "avg": 25.21,
-    "last": 0
-  },
-  {
     "name": "Jordan Poole",
     "espn": "4277956",
     "status": null,
     "team_abbr": "BKN",
     "pos": "SG, PG",
     "fpts": 1579.75,
-    "avg": 19.41,
-    "last": 3.5
+    "avg": 19.72,
+    "last": 28.5
   },
   {
     "name": "Oso Ighodaro",
@@ -1880,8 +1880,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "SAC",
     "pos": "PF, C",
     "fpts": 1499.75,
-    "avg": 26.09,
-    "last": 17.25
+    "avg": 25.88,
+    "last": 20.25
   },
   {
     "name": "Anfernee Simons",
@@ -1890,8 +1890,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "PHI",
     "pos": "SG, PG",
     "fpts": 1680.5,
-    "avg": 17.22,
-    "last": 29.25
+    "avg": 17.2,
+    "last": 16.75
   },
   {
     "name": "Mitchell Robinson",
@@ -1904,16 +1904,6 @@ window.NBA_FREE_AGENTS = [
     "last": 23.75
   },
   {
-    "name": "Derrick Jones Jr.",
-    "espn": "3936099",
-    "status": "DTD",
-    "team_abbr": "DEN",
-    "pos": "SF, PF",
-    "fpts": 1299.25,
-    "avg": 27.48,
-    "last": 7
-  },
-  {
     "name": "Jaxson Hayes",
     "espn": "4397077",
     "status": null,
@@ -1924,9 +1914,19 @@ window.NBA_FREE_AGENTS = [
     "last": 42
   },
   {
+    "name": "Derrick Jones Jr.",
+    "espn": "3936099",
+    "status": "DTD",
+    "team_abbr": "DEN",
+    "pos": "SF, PF",
+    "fpts": 1299.25,
+    "avg": 27.48,
+    "last": 7
+  },
+  {
     "name": "Kyle Kuzma",
     "espn": "3134907",
-    "status": "OUT",
+    "status": "DTD",
     "team_abbr": "MIL",
     "pos": "PF, SF",
     "fpts": 1580.5,
@@ -1940,8 +1940,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "POR",
     "pos": "PG, SG",
     "fpts": 1784,
-    "avg": 18.94,
-    "last": 26
+    "avg": 18.38,
+    "last": 0.5
   },
   {
     "name": "Dennis Schroder",
@@ -1950,8 +1950,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "CHA",
     "pos": "PG",
     "fpts": 1732.25,
-    "avg": 20.5,
-    "last": 43
+    "avg": 20.98,
+    "last": 30.5
   },
   {
     "name": "Malik Monk",
@@ -1960,8 +1960,8 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "SAC",
     "pos": "SG, PG",
     "fpts": 2013.75,
-    "avg": 15.93,
-    "last": 10.5
+    "avg": 16.43,
+    "last": 29.25
   },
   {
     "name": "Bobby Portis",
@@ -1970,7 +1970,7 @@ window.NBA_FREE_AGENTS = [
     "team_abbr": "MIA",
     "pos": "PF, C",
     "fpts": 1541.5,
-    "avg": 18.45,
-    "last": 22.5
+    "avg": 17.89,
+    "last": 0.25
   }
 ];

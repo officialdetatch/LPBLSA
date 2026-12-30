@@ -56,7 +56,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "CIN",
         "pos": "QB",
-        "fpts": 39.64,
+        "fpts": 39.63,
         "avg": 22.26,
         "last": 21.48
       },
@@ -197,7 +197,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "GB",
         "pos": "QB",
-        "fpts": 35.12,
+        "fpts": 35.11,
         "avg": 20,
         "last": 15.2
       },
@@ -217,7 +217,7 @@ window.LEAGUE_ROSTERS = {
         "status": "Q",
         "team_abbr": "TEN",
         "pos": "WR",
-        "fpts": 25.05,
+        "fpts": 24.61,
         "avg": 11.89,
         "last": 0
       },
@@ -242,7 +242,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "QB",
-        "fpts": 35.68,
+        "fpts": 35.69,
         "avg": 17.13,
         "last": 13.84
       },
@@ -322,7 +322,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "TEN",
         "pos": "RB",
-        "fpts": 29.92,
+        "fpts": 29.93,
         "avg": 14.69,
         "last": 18
       },
@@ -363,7 +363,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "WR",
-        "fpts": 17.4,
+        "fpts": 17.41,
         "avg": 8.01,
         "last": 15.6
       },
@@ -372,7 +372,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "BAL",
         "pos": "D/ST",
-        "fpts": 12.31,
+        "fpts": 12.41,
         "avg": 5.67,
         "last": 10
       },
@@ -507,7 +507,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "LV",
         "pos": "RB",
-        "fpts": 29.83,
+        "fpts": 29.9,
         "avg": 14.54,
         "last": 22.7
       },
@@ -672,7 +672,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "TE",
-        "fpts": 23.09,
+        "fpts": 23.1,
         "avg": 10.69,
         "last": 9
       },
@@ -743,7 +743,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "GB",
         "pos": "WR",
-        "fpts": 25.34,
+        "fpts": 25.33,
         "avg": 15.12,
         "last": 8.06
       },
@@ -763,7 +763,7 @@ window.LEAGUE_ROSTERS = {
         "status": "OUT",
         "team_abbr": "NE",
         "pos": "QB",
-        "fpts": 17.98,
+        "fpts": 17.99,
         "avg": 18.22,
         "last": 0
       },
@@ -858,7 +858,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "LV",
         "pos": "TE",
-        "fpts": 24.7,
+        "fpts": 25.75,
         "avg": 14.71,
         "last": 14.5
       },
@@ -919,7 +919,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "WSH",
         "pos": "QB",
-        "fpts": 33.56,
+        "fpts": 33.57,
         "avg": 15.57,
         "last": 13.42
       },
@@ -996,7 +996,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "PHI",
     "pos": "WR",
-    "fpts": 24.64,
+    "fpts": 23.82,
     "avg": 13.79,
     "last": 5.9
   },
@@ -1135,7 +1135,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "HOU",
     "pos": "D/ST",
-    "fpts": 11.68,
+    "fpts": 11.7,
     "avg": 5.8,
     "last": 10
   },
@@ -1160,6 +1160,15 @@ window.FREE_AGENTS = [
     "last": 0
   },
   {
+    "name": "Broncos",
+    "status": null,
+    "team_abbr": "DEN",
+    "pos": "D/ST",
+    "fpts": 15.14,
+    "avg": 6.73,
+    "last": 7
+  },
+  {
     "name": "Jakobi Meyers",
     "espn": "3916433",
     "status": null,
@@ -1168,15 +1177,6 @@ window.FREE_AGENTS = [
     "fpts": 17.14,
     "avg": 8.85,
     "last": 13.6
-  },
-  {
-    "name": "Broncos",
-    "status": null,
-    "team_abbr": "DEN",
-    "pos": "D/ST",
-    "fpts": 15.14,
-    "avg": 6.73,
-    "last": 7
   },
   {
     "name": "Kyle Monangai",
@@ -1244,7 +1244,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "DEN",
     "pos": "RB",
-    "fpts": 23.62,
+    "fpts": 23.63,
     "avg": 10.1,
     "last": 10.7
   },
@@ -1299,15 +1299,6 @@ window.FREE_AGENTS = [
     "last": 4.7
   },
   {
-    "name": "Buccaneers",
-    "status": null,
-    "team_abbr": "TB",
-    "pos": "D/ST",
-    "fpts": 12.43,
-    "avg": 8.33,
-    "last": 12
-  },
-  {
     "name": "Braelon Allen",
     "espn": "4685247",
     "status": null,
@@ -1316,6 +1307,15 @@ window.FREE_AGENTS = [
     "fpts": 20.09,
     "avg": 10.92,
     "last": 19.5
+  },
+  {
+    "name": "Buccaneers",
+    "status": null,
+    "team_abbr": "TB",
+    "pos": "D/ST",
+    "fpts": 12.43,
+    "avg": 8.33,
+    "last": 12
   },
   {
     "name": "Matthew Stafford",
@@ -1429,7 +1429,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "JAX",
     "pos": "D/ST",
-    "fpts": 14.7,
+    "fpts": 14.66,
     "avg": 7.07,
     "last": 5
   },
@@ -1498,7 +1498,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "PHI",
     "pos": "TE",
-    "fpts": 9.85,
+    "fpts": 9.88,
     "avg": 6.96,
     "last": 5.4
   },
@@ -1616,7 +1616,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "IND",
     "pos": "QB",
-    "fpts": 29.22,
+    "fpts": 29.23,
     "avg": 11.02,
     "last": 16.42
   },
@@ -1626,7 +1626,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "TEN",
     "pos": "WR",
-    "fpts": 11.33,
+    "fpts": 11.34,
     "avg": 6.33,
     "last": 5.7
   },
@@ -1716,7 +1716,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "PHI",
     "pos": "WR",
-    "fpts": 11.44,
+    "fpts": 12.13,
     "avg": 6.25,
     "last": 5.4
   },
@@ -1746,7 +1746,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "LV",
     "pos": "WR",
-    "fpts": 11.81,
+    "fpts": 12.7,
     "avg": 8.67,
     "last": 1.3
   },
@@ -1781,16 +1781,6 @@ window.FREE_AGENTS = [
     "last": 11.22
   },
   {
-    "name": "Samaje Perine",
-    "espn": "3116389",
-    "status": "Q",
-    "team_abbr": "CIN",
-    "pos": "RB",
-    "fpts": 16.14,
-    "avg": 7.46,
-    "last": 30.1
-  },
-  {
     "name": "Tank Dell",
     "espn": "4366031",
     "status": "Q",
@@ -1799,6 +1789,16 @@ window.FREE_AGENTS = [
     "fpts": 13.59,
     "avg": 7.25,
     "last": 0
+  },
+  {
+    "name": "Samaje Perine",
+    "espn": "3116389",
+    "status": "Q",
+    "team_abbr": "CIN",
+    "pos": "RB",
+    "fpts": 16.14,
+    "avg": 7.46,
+    "last": 30.1
   },
   {
     "name": "Rachaad White",
