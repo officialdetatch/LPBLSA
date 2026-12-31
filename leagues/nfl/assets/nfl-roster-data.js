@@ -106,7 +106,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "JAX",
         "pos": "WR",
-        "fpts": 26.06,
+        "fpts": 26.1,
         "avg": 11.73,
         "last": 0.9
       },
@@ -123,7 +123,7 @@ window.LEAGUE_ROSTERS = {
       {
         "name": "Jahmyr Gibbs",
         "espn": "4429795",
-        "status": null,
+        "status": "Q",
         "team_abbr": "DET",
         "pos": "RB",
         "fpts": 45.04,
@@ -151,22 +151,22 @@ window.LEAGUE_ROSTERS = {
         "last": 15.2
       },
       {
-        "name": "Saints",
+        "name": "Bills",
         "status": null,
-        "team_abbr": "NO",
+        "team_abbr": "BUF",
         "pos": "D/ST",
-        "fpts": 11.89,
-        "avg": 4.53,
-        "last": 13
+        "fpts": 12.42,
+        "avg": 4.4,
+        "last": 1
       },
       {
-        "name": "Brandon Aubrey",
-        "espn": "3953687",
+        "name": "Matt Gay",
+        "espn": "4249087",
         "status": null,
-        "team_abbr": "DAL",
+        "team_abbr": "LV",
         "pos": "K",
-        "fpts": 16.62,
-        "avg": 7.6,
+        "fpts": 18.35,
+        "avg": 9.6,
         "last": 8
       }
     ],
@@ -202,16 +202,6 @@ window.LEAGUE_ROSTERS = {
         "last": 12.5
       },
       {
-        "name": "Carnell Tate",
-        "espn": "4871023",
-        "status": "Q",
-        "team_abbr": "TEN",
-        "pos": "WR",
-        "fpts": 24.61,
-        "avg": 11.89,
-        "last": 0
-      },
-      {
         "name": "Jake Bates",
         "espn": "4689936",
         "status": null,
@@ -230,6 +220,16 @@ window.LEAGUE_ROSTERS = {
         "fpts": 12.3,
         "avg": 6.08,
         "last": 8.8
+      },
+      {
+        "name": "Kaelon Black",
+        "espn": "4696044",
+        "status": null,
+        "team_abbr": "SF",
+        "pos": "RB",
+        "fpts": 21.31,
+        "avg": 5.24,
+        "last": 1
       }
     ],
     "ir": []
@@ -242,7 +242,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "QB",
-        "fpts": 35.69,
+        "fpts": 35.7,
         "avg": 17.13,
         "last": 13.84
       },
@@ -262,7 +262,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "RB",
-        "fpts": 41.83,
+        "fpts": 41.85,
         "avg": 20.82,
         "last": 15.6
       },
@@ -282,14 +282,14 @@ window.LEAGUE_ROSTERS = {
         "status": "Q",
         "team_abbr": "SF",
         "pos": "WR",
-        "fpts": 22.89,
+        "fpts": 22.99,
         "avg": 11.19,
         "last": 0
       },
       {
         "name": "Denzel Boston",
         "espn": "4832800",
-        "status": null,
+        "status": "Q",
         "team_abbr": "CLE",
         "pos": "WR",
         "fpts": 20.29,
@@ -302,7 +302,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "SF",
         "pos": "TE",
-        "fpts": 21.31,
+        "fpts": 22,
         "avg": 11.56,
         "last": 3.7
       },
@@ -612,7 +612,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "SF",
         "pos": "QB",
-        "fpts": 45.37,
+        "fpts": 45.68,
         "avg": 21.37,
         "last": 2.64
       },
@@ -865,17 +865,17 @@ window.LEAGUE_ROSTERS = {
       {
         "name": "Christian McCaffrey",
         "espn": "3117251",
-        "status": null,
+        "status": "D",
         "team_abbr": "SF",
         "pos": "RB",
-        "fpts": 39.94,
+        "fpts": 20.39,
         "avg": 19.27,
         "last": 7.2
       },
       {
         "name": "Josh Jacobs",
         "espn": "4047365",
-        "status": null,
+        "status": "Q",
         "team_abbr": "GB",
         "pos": "RB",
         "fpts": 28.24,
@@ -897,7 +897,7 @@ window.LEAGUE_ROSTERS = {
         "status": null,
         "team_abbr": "KC",
         "pos": "D/ST",
-        "fpts": 15.66,
+        "fpts": 15.67,
         "avg": 7.33,
         "last": 14
       },
@@ -1011,6 +1011,16 @@ window.FREE_AGENTS = [
     "last": 4
   },
   {
+    "name": "Tyler Warren",
+    "espn": "4431459",
+    "status": null,
+    "team_abbr": "IND",
+    "pos": "TE",
+    "fpts": 15.31,
+    "avg": 8.44,
+    "last": 17.8
+  },
+  {
     "name": "Omarion Hampton",
     "espn": "4685382",
     "status": null,
@@ -1021,14 +1031,14 @@ window.FREE_AGENTS = [
     "last": 9.8
   },
   {
-    "name": "Tyler Warren",
-    "espn": "4431459",
-    "status": null,
-    "team_abbr": "IND",
-    "pos": "TE",
-    "fpts": 15.31,
-    "avg": 8.44,
-    "last": 17.8
+    "name": "Carnell Tate",
+    "espn": "4871023",
+    "status": "Q",
+    "team_abbr": "TEN",
+    "pos": "WR",
+    "fpts": 24.61,
+    "avg": 11.89,
+    "last": 0
   },
   {
     "name": "Zach Charbonnet",
@@ -1116,19 +1126,9 @@ window.FREE_AGENTS = [
     "status": "Q",
     "team_abbr": "WSH",
     "pos": "WR",
-    "fpts": 16.32,
+    "fpts": 16.5,
     "avg": 9.4,
     "last": 1.2
-  },
-  {
-    "name": "Ollie Gordon II",
-    "espn": "4711533",
-    "status": "Q",
-    "team_abbr": "MIA",
-    "pos": "RB",
-    "fpts": 23.44,
-    "avg": 10.08,
-    "last": 14.3
   },
   {
     "name": "Jeremiyah Love",
@@ -1139,6 +1139,16 @@ window.FREE_AGENTS = [
     "fpts": 21.32,
     "avg": 8.6,
     "last": 12.3
+  },
+  {
+    "name": "Ollie Gordon II",
+    "espn": "4711533",
+    "status": null,
+    "team_abbr": "MIA",
+    "pos": "RB",
+    "fpts": 23.44,
+    "avg": 10.08,
+    "last": 14.3
   },
   {
     "name": "Broncos",
@@ -1155,7 +1165,7 @@ window.FREE_AGENTS = [
     "status": "Q",
     "team_abbr": "SF",
     "pos": "WR",
-    "fpts": 23.71,
+    "fpts": 23.97,
     "avg": 11.56,
     "last": 0
   },
@@ -1165,9 +1175,19 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "JAX",
     "pos": "WR",
-    "fpts": 17.14,
+    "fpts": 17.16,
     "avg": 8.85,
     "last": 13.6
+  },
+  {
+    "name": "Brandon Aubrey",
+    "espn": "3953687",
+    "status": null,
+    "team_abbr": "DAL",
+    "pos": "K",
+    "fpts": 16.62,
+    "avg": 7.6,
+    "last": 8
   },
   {
     "name": "Will Reichard",
@@ -1190,6 +1210,16 @@ window.FREE_AGENTS = [
     "last": 19.8
   },
   {
+    "name": "Pat Bryant",
+    "espn": "4600981",
+    "status": null,
+    "team_abbr": "DEN",
+    "pos": "WR",
+    "fpts": 22.86,
+    "avg": 12.3,
+    "last": 22.1
+  },
+  {
     "name": "Jaylen Waddle",
     "espn": "4372016",
     "status": null,
@@ -1210,16 +1240,6 @@ window.FREE_AGENTS = [
     "last": 4
   },
   {
-    "name": "Pat Bryant",
-    "espn": "4600981",
-    "status": null,
-    "team_abbr": "DEN",
-    "pos": "WR",
-    "fpts": 22.86,
-    "avg": 12.3,
-    "last": 22.1
-  },
-  {
     "name": "Dalton Kincaid",
     "espn": "4385690",
     "status": "Q",
@@ -1228,6 +1248,16 @@ window.FREE_AGENTS = [
     "fpts": 14.8,
     "avg": 8.04,
     "last": 14.6
+  },
+  {
+    "name": "RJ Harvey",
+    "espn": "4568490",
+    "status": null,
+    "team_abbr": "DEN",
+    "pos": "RB",
+    "fpts": 23.63,
+    "avg": 10.1,
+    "last": 10.7
   },
   {
     "name": "Kyle Monangai",
@@ -1249,22 +1279,12 @@ window.FREE_AGENTS = [
     "last": 10
   },
   {
-    "name": "RJ Harvey",
-    "espn": "4568490",
-    "status": null,
-    "team_abbr": "DEN",
-    "pos": "RB",
-    "fpts": 23.63,
-    "avg": 10.1,
-    "last": 10.7
-  },
-  {
     "name": "Jacory Croskey-Merritt",
     "espn": "4575131",
     "status": null,
     "team_abbr": "WSH",
     "pos": "RB",
-    "fpts": 24.32,
+    "fpts": 24.38,
     "avg": 10.84,
     "last": 20.7
   },
@@ -1274,7 +1294,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "KC",
     "pos": "WR",
-    "fpts": 12.82,
+    "fpts": 13.28,
     "avg": 6.45,
     "last": 5.2
   },
@@ -1299,6 +1319,15 @@ window.FREE_AGENTS = [
     "last": 4.7
   },
   {
+    "name": "Rams",
+    "status": null,
+    "team_abbr": "LAR",
+    "pos": "D/ST",
+    "fpts": 14.99,
+    "avg": 5.87,
+    "last": 1
+  },
+  {
     "name": "Matthew Stafford",
     "espn": "12483",
     "status": null,
@@ -1307,15 +1336,6 @@ window.FREE_AGENTS = [
     "fpts": 22.31,
     "avg": 13.34,
     "last": 3.64
-  },
-  {
-    "name": "Rams",
-    "status": null,
-    "team_abbr": "LAR",
-    "pos": "D/ST",
-    "fpts": 14.99,
-    "avg": 5.87,
-    "last": 1
   },
   {
     "name": "Spencer Shrader",
@@ -1338,6 +1358,15 @@ window.FREE_AGENTS = [
     "last": 0
   },
   {
+    "name": "Jaguars",
+    "status": null,
+    "team_abbr": "JAX",
+    "pos": "D/ST",
+    "fpts": 14.66,
+    "avg": 7.07,
+    "last": 5
+  },
+  {
     "name": "Tyler Allgeier",
     "espn": "4373626",
     "status": null,
@@ -1348,47 +1377,9 @@ window.FREE_AGENTS = [
     "last": 14.5
   },
   {
-    "name": "Jaguars",
-    "status": null,
-    "team_abbr": "JAX",
-    "pos": "D/ST",
-    "fpts": 14.66,
-    "avg": 7.07,
-    "last": 5
-  },
-  {
-    "name": "Cam Ward",
-    "espn": "4688380",
-    "status": null,
-    "team_abbr": "TEN",
-    "pos": "QB",
-    "fpts": 27.78,
-    "avg": 16.08,
-    "last": 8.5
-  },
-  {
-    "name": "Bills",
-    "status": null,
-    "team_abbr": "BUF",
-    "pos": "D/ST",
-    "fpts": 12.42,
-    "avg": 4.4,
-    "last": 1
-  },
-  {
-    "name": "Kirk Cousins",
-    "espn": "14880",
-    "status": null,
-    "team_abbr": "MIN",
-    "pos": "QB",
-    "fpts": 26.83,
-    "avg": 16.42,
-    "last": 13.34
-  },
-  {
     "name": "Woody Marks",
     "espn": "4429059",
-    "status": null,
+    "status": "Q",
     "team_abbr": "HOU",
     "pos": "RB",
     "fpts": 19.57,
@@ -1405,6 +1396,26 @@ window.FREE_AGENTS = [
     "last": 17
   },
   {
+    "name": "Kirk Cousins",
+    "espn": "14880",
+    "status": null,
+    "team_abbr": "MIN",
+    "pos": "QB",
+    "fpts": 26.83,
+    "avg": 16.42,
+    "last": 13.34
+  },
+  {
+    "name": "Cam Ward",
+    "espn": "4688380",
+    "status": null,
+    "team_abbr": "TEN",
+    "pos": "QB",
+    "fpts": 27.78,
+    "avg": 16.08,
+    "last": 8.5
+  },
+  {
     "name": "Puka Nacua",
     "espn": "4426515",
     "status": "IR",
@@ -1413,15 +1424,6 @@ window.FREE_AGENTS = [
     "fpts": 0,
     "avg": 19.8,
     "last": 0
-  },
-  {
-    "name": "Buccaneers",
-    "status": null,
-    "team_abbr": "TB",
-    "pos": "D/ST",
-    "fpts": 12.36,
-    "avg": 8.33,
-    "last": 12
   },
   {
     "name": "Emmett Johnson",
@@ -1434,14 +1436,13 @@ window.FREE_AGENTS = [
     "last": 4.3
   },
   {
-    "name": "Matt Gay",
-    "espn": "4249087",
+    "name": "Buccaneers",
     "status": null,
-    "team_abbr": "LV",
-    "pos": "K",
-    "fpts": 18.35,
-    "avg": 9.6,
-    "last": 8
+    "team_abbr": "TB",
+    "pos": "D/ST",
+    "fpts": 12.36,
+    "avg": 8.33,
+    "last": 12
   },
   {
     "name": "Jordan Mason",
@@ -1484,16 +1485,6 @@ window.FREE_AGENTS = [
     "last": 12.9
   },
   {
-    "name": "Cameron Dicker",
-    "espn": "4362081",
-    "status": null,
-    "team_abbr": "LAC",
-    "pos": "K",
-    "fpts": 15.46,
-    "avg": 6.93,
-    "last": 7
-  },
-  {
     "name": "Marvin Harrison Jr.",
     "espn": "4432708",
     "status": null,
@@ -1502,6 +1493,16 @@ window.FREE_AGENTS = [
     "fpts": 17.22,
     "avg": 7.4,
     "last": 15.6
+  },
+  {
+    "name": "Cameron Dicker",
+    "espn": "4362081",
+    "status": null,
+    "team_abbr": "LAC",
+    "pos": "K",
+    "fpts": 15.46,
+    "avg": 6.93,
+    "last": 7
   },
   {
     "name": "Dallas Goedert",
@@ -1523,16 +1524,6 @@ window.FREE_AGENTS = [
     "last": 7
   },
   {
-    "name": "Tucker Kraft",
-    "espn": "4572680",
-    "status": "IR",
-    "team_abbr": "GB",
-    "pos": "TE",
-    "fpts": 0,
-    "avg": 6.62,
-    "last": 0
-  },
-  {
     "name": "Justice Hill",
     "espn": "4038441",
     "status": null,
@@ -1541,6 +1532,16 @@ window.FREE_AGENTS = [
     "fpts": 20.27,
     "avg": 8.31,
     "last": 16.8
+  },
+  {
+    "name": "Tucker Kraft",
+    "espn": "4572680",
+    "status": "IR",
+    "team_abbr": "GB",
+    "pos": "TE",
+    "fpts": 0,
+    "avg": 6.62,
+    "last": 0
   },
   {
     "name": "Courtland Sutton",
@@ -1558,7 +1559,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "SF",
     "pos": "WR",
-    "fpts": 11.22,
+    "fpts": 12.83,
     "avg": 7.65,
     "last": 11.4
   },
@@ -1592,26 +1593,6 @@ window.FREE_AGENTS = [
     "last": 8
   },
   {
-    "name": "Chig Okonkwo",
-    "espn": "4360635",
-    "status": null,
-    "team_abbr": "WSH",
-    "pos": "TE",
-    "fpts": 8.92,
-    "avg": 4.7,
-    "last": 3.6
-  },
-  {
-    "name": "Xavier Worthy",
-    "espn": "4683062",
-    "status": "Q",
-    "team_abbr": "KC",
-    "pos": "WR",
-    "fpts": 8.24,
-    "avg": 4.67,
-    "last": 0.2
-  },
-  {
     "name": "Dylan Sampson",
     "espn": "5081397",
     "status": null,
@@ -1620,6 +1601,16 @@ window.FREE_AGENTS = [
     "fpts": 18.39,
     "avg": 7.22,
     "last": 6.6
+  },
+  {
+    "name": "Xavier Worthy",
+    "espn": "4683062",
+    "status": "OUT",
+    "team_abbr": "KC",
+    "pos": "WR",
+    "fpts": 4.25,
+    "avg": 4.67,
+    "last": 0.2
   },
   {
     "name": "Caleb Douglas",
@@ -1632,12 +1623,22 @@ window.FREE_AGENTS = [
     "last": 22
   },
   {
+    "name": "Chig Okonkwo",
+    "espn": "4360635",
+    "status": null,
+    "team_abbr": "WSH",
+    "pos": "TE",
+    "fpts": 8.97,
+    "avg": 4.7,
+    "last": 3.6
+  },
+  {
     "name": "J.K. Dobbins",
     "espn": "4241985",
     "status": null,
     "team_abbr": "JAX",
     "pos": "RB",
-    "fpts": 14.27,
+    "fpts": 14.26,
     "avg": 6.48,
     "last": 9.4
   },
@@ -1672,6 +1673,15 @@ window.FREE_AGENTS = [
     "last": 11.6
   },
   {
+    "name": "Saints",
+    "status": null,
+    "team_abbr": "NO",
+    "pos": "D/ST",
+    "fpts": 11.89,
+    "avg": 4.53,
+    "last": 13
+  },
+  {
     "name": "Makai Lemon",
     "espn": "4870795",
     "status": null,
@@ -1682,14 +1692,14 @@ window.FREE_AGENTS = [
     "last": 5.4
   },
   {
-    "name": "Samaje Perine",
-    "espn": "3116389",
+    "name": "Juwan Johnson",
+    "espn": "3929645",
     "status": null,
-    "team_abbr": "CIN",
-    "pos": "RB",
-    "fpts": 16.14,
-    "avg": 7.46,
-    "last": 30.1
+    "team_abbr": "NO",
+    "pos": "TE",
+    "fpts": 13.19,
+    "avg": 7.05,
+    "last": 10.7
   },
   {
     "name": "Justin Herbert",
@@ -1702,14 +1712,14 @@ window.FREE_AGENTS = [
     "last": 19.92
   },
   {
-    "name": "Juwan Johnson",
-    "espn": "3929645",
+    "name": "Samaje Perine",
+    "espn": "3116389",
     "status": null,
-    "team_abbr": "NO",
-    "pos": "TE",
-    "fpts": 13.19,
-    "avg": 7.05,
-    "last": 10.7
+    "team_abbr": "CIN",
+    "pos": "RB",
+    "fpts": 16.14,
+    "avg": 7.46,
+    "last": 30.1
   },
   {
     "name": "Cade Otton",
@@ -1747,7 +1757,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "JAX",
     "pos": "TE",
-    "fpts": 9.77,
+    "fpts": 9.76,
     "avg": 6.06,
     "last": 6
   },
@@ -1777,19 +1787,9 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "WSH",
     "pos": "RB",
-    "fpts": 6.01,
+    "fpts": 6.1,
     "avg": 5.61,
     "last": 2.7
-  },
-  {
-    "name": "Elic Ayomanor",
-    "espn": "4883647",
-    "status": null,
-    "team_abbr": "TEN",
-    "pos": "WR",
-    "fpts": 11.34,
-    "avg": 6.33,
-    "last": 5.7
   },
   {
     "name": "Tank Dell",
@@ -1800,6 +1800,16 @@ window.FREE_AGENTS = [
     "fpts": 13.59,
     "avg": 7.25,
     "last": 0
+  },
+  {
+    "name": "Elic Ayomanor",
+    "espn": "4883647",
+    "status": null,
+    "team_abbr": "TEN",
+    "pos": "WR",
+    "fpts": 11.34,
+    "avg": 6.33,
+    "last": 5.7
   },
   {
     "name": "Pat Freiermuth",
@@ -1822,14 +1832,14 @@ window.FREE_AGENTS = [
     "last": 0
   },
   {
-    "name": "Brian Robinson Jr.",
-    "espn": "4241474",
+    "name": "Antonio Williams",
+    "espn": "5081432",
     "status": null,
-    "team_abbr": "ATL",
-    "pos": "RB",
-    "fpts": 8.99,
-    "avg": 7.58,
-    "last": 4.2
+    "team_abbr": "WSH",
+    "pos": "WR",
+    "fpts": 19.28,
+    "avg": 8.61,
+    "last": 18.8
   },
   {
     "name": "Packers",
@@ -1839,6 +1849,16 @@ window.FREE_AGENTS = [
     "fpts": 8.31,
     "avg": 6.67,
     "last": 7
+  },
+  {
+    "name": "Brian Robinson Jr.",
+    "espn": "4241474",
+    "status": null,
+    "team_abbr": "ATL",
+    "pos": "RB",
+    "fpts": 8.99,
+    "avg": 7.58,
+    "last": 4.2
   },
   {
     "name": "Cairo Santos",
@@ -1871,16 +1891,6 @@ window.FREE_AGENTS = [
     "last": 9.8
   },
   {
-    "name": "Antonio Williams",
-    "espn": "5081432",
-    "status": null,
-    "team_abbr": "WSH",
-    "pos": "WR",
-    "fpts": 19.09,
-    "avg": 8.61,
-    "last": 18.8
-  },
-  {
     "name": "Baker Mayfield",
     "espn": "3052587",
     "status": null,
@@ -1905,7 +1915,7 @@ window.FREE_AGENTS = [
     "status": null,
     "team_abbr": "PHI",
     "pos": "D/ST",
-    "fpts": 7.47,
+    "fpts": 7.62,
     "avg": 3.4,
     "last": 3
   },
@@ -1920,16 +1930,6 @@ window.FREE_AGENTS = [
     "last": 2.6
   },
   {
-    "name": "DeMario Douglas",
-    "espn": "4427095",
-    "status": null,
-    "team_abbr": "NE",
-    "pos": "WR",
-    "fpts": 12.89,
-    "avg": 7.05,
-    "last": 0.8
-  },
-  {
     "name": "Chris Godwin Jr.",
     "espn": "3116165",
     "status": null,
@@ -1940,14 +1940,14 @@ window.FREE_AGENTS = [
     "last": 7.3
   },
   {
-    "name": "Alec Pierce",
-    "espn": "4360078",
-    "status": "IR",
-    "team_abbr": "IND",
+    "name": "DeMario Douglas",
+    "espn": "4427095",
+    "status": null,
+    "team_abbr": "NE",
     "pos": "WR",
-    "fpts": 0,
-    "avg": 4.85,
-    "last": 0
+    "fpts": 12.89,
+    "avg": 7.05,
+    "last": 0.8
   },
   {
     "name": "Audric Estime",
@@ -1960,14 +1960,14 @@ window.FREE_AGENTS = [
     "last": 22.2
   },
   {
-    "name": "Eddy Pineiro",
-    "espn": "4034949",
-    "status": null,
-    "team_abbr": "SF",
-    "pos": "K",
-    "fpts": 16.8,
-    "avg": 5.8,
-    "last": 12
+    "name": "Alec Pierce",
+    "espn": "4360078",
+    "status": "IR",
+    "team_abbr": "IND",
+    "pos": "WR",
+    "fpts": 0,
+    "avg": 4.85,
+    "last": 0
   },
   {
     "name": "Evan McPherson",
