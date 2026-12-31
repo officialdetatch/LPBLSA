@@ -14,8 +14,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".700",
     "gb": "--",
-    "pf": 17472.5,
-    "pa": 15806.5,
+    "pf": 17627.75,
+    "pa": 15973.5,
     "streak": "W4",
     "playoff": "99%"
   },
@@ -26,10 +26,10 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".700",
     "gb": "--",
-    "pf": 16774.5,
-    "pa": 14943.75,
+    "pf": 16941.5,
+    "pa": 15099,
     "streak": "W2",
-    "playoff": "99%"
+    "playoff": "100%"
   },
   {
     "team": "imcebollin",
@@ -38,8 +38,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".600",
     "gb": "1",
-    "pf": 16190.5,
-    "pa": 15220.25,
+    "pf": 16274.75,
+    "pa": 15448.5,
     "streak": "W1",
     "playoff": "96%"
   },
@@ -50,8 +50,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".400",
     "gb": "3",
-    "pf": 15840.5,
-    "pa": 16188.5,
+    "pf": 16068.75,
+    "pa": 16272.75,
     "streak": "L2",
     "playoff": "54%"
   },
@@ -62,8 +62,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".400",
     "gb": "3",
-    "pf": 15339,
-    "pa": 15457.25,
+    "pf": 15512.5,
+    "pa": 15656.5,
     "streak": "L1",
     "playoff": "49%"
   },
@@ -74,8 +74,8 @@ window.LEAGUE_STANDINGS = [
     "t": 0,
     "pct": ".200",
     "gb": "5",
-    "pf": 12620.75,
-    "pa": 16621.5,
+    "pf": 12820,
+    "pa": 16795,
     "streak": "L7",
     "playoff": "3%"
   }
