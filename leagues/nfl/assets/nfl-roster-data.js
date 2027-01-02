@@ -1250,16 +1250,6 @@ window.FREE_AGENTS = [
     "last": 10.7
   },
   {
-    "name": "Kyle Monangai",
-    "espn": "4608686",
-    "status": "OUT",
-    "team_abbr": "CHI",
-    "pos": "RB",
-    "fpts": 0,
-    "avg": 11.67,
-    "last": 7.3
-  },
-  {
     "name": "Jacory Croskey-Merritt",
     "espn": "4575131",
     "status": null,
@@ -1268,6 +1258,16 @@ window.FREE_AGENTS = [
     "fpts": 24.38,
     "avg": 10.84,
     "last": 20.7
+  },
+  {
+    "name": "Kyle Monangai",
+    "espn": "4608686",
+    "status": "OUT",
+    "team_abbr": "CHI",
+    "pos": "RB",
+    "fpts": 0,
+    "avg": 11.67,
+    "last": 7.3
   },
   {
     "name": "Texans",
@@ -1328,15 +1328,6 @@ window.FREE_AGENTS = [
     "last": 3.64
   },
   {
-    "name": "Jaguars",
-    "status": null,
-    "team_abbr": "JAX",
-    "pos": "D/ST",
-    "fpts": 14.66,
-    "avg": 7.07,
-    "last": 5
-  },
-  {
     "name": "Kaelon Black",
     "espn": "4696044",
     "status": null,
@@ -1345,6 +1336,15 @@ window.FREE_AGENTS = [
     "fpts": 21.63,
     "avg": 5.24,
     "last": 1
+  },
+  {
+    "name": "Jaguars",
+    "status": null,
+    "team_abbr": "JAX",
+    "pos": "D/ST",
+    "fpts": 14.66,
+    "avg": 7.07,
+    "last": 5
   },
   {
     "name": "Lamar Jackson",
@@ -1456,15 +1456,6 @@ window.FREE_AGENTS = [
     "last": 4.3
   },
   {
-    "name": "Buccaneers",
-    "status": null,
-    "team_abbr": "TB",
-    "pos": "D/ST",
-    "fpts": 12.26,
-    "avg": 8.33,
-    "last": 12
-  },
-  {
     "name": "Rico Dowdle",
     "espn": "4038815",
     "status": null,
@@ -1473,6 +1464,15 @@ window.FREE_AGENTS = [
     "fpts": 15.39,
     "avg": 5.46,
     "last": 3.6
+  },
+  {
+    "name": "Buccaneers",
+    "status": null,
+    "team_abbr": "TB",
+    "pos": "D/ST",
+    "fpts": 12.26,
+    "avg": 8.33,
+    "last": 12
   },
   {
     "name": "Marvin Harrison Jr.",
@@ -1493,6 +1493,16 @@ window.FREE_AGENTS = [
     "fpts": 15.46,
     "avg": 6.93,
     "last": 7
+  },
+  {
+    "name": "Keenan Allen",
+    "espn": "15818",
+    "status": null,
+    "team_abbr": "SF",
+    "pos": "WR",
+    "fpts": 17.86,
+    "avg": 7.65,
+    "last": 11.4
   },
   {
     "name": "Emanuel Wilson",
@@ -1523,16 +1533,6 @@ window.FREE_AGENTS = [
     "fpts": 20.27,
     "avg": 8.54,
     "last": 12
-  },
-  {
-    "name": "Keenan Allen",
-    "espn": "15818",
-    "status": null,
-    "team_abbr": "SF",
-    "pos": "WR",
-    "fpts": 17.86,
-    "avg": 7.65,
-    "last": 11.4
   },
   {
     "name": "Tucker Kraft",
@@ -1712,16 +1712,6 @@ window.FREE_AGENTS = [
     "last": 19.92
   },
   {
-    "name": "Samaje Perine",
-    "espn": "3116389",
-    "status": null,
-    "team_abbr": "CIN",
-    "pos": "RB",
-    "fpts": 16.14,
-    "avg": 7.31,
-    "last": 5
-  },
-  {
     "name": "Antonio Williams",
     "espn": "5081432",
     "status": null,
@@ -1730,6 +1720,16 @@ window.FREE_AGENTS = [
     "fpts": 19.3,
     "avg": 8.61,
     "last": 18.8
+  },
+  {
+    "name": "Samaje Perine",
+    "espn": "3116389",
+    "status": null,
+    "team_abbr": "CIN",
+    "pos": "RB",
+    "fpts": 16.14,
+    "avg": 7.31,
+    "last": 5
   },
   {
     "name": "TreVeyon Henderson",
@@ -1832,6 +1832,15 @@ window.FREE_AGENTS = [
     "last": 0
   },
   {
+    "name": "Packers",
+    "status": null,
+    "team_abbr": "GB",
+    "pos": "D/ST",
+    "fpts": 8.31,
+    "avg": 6.67,
+    "last": 7
+  },
+  {
     "name": "Elic Ayomanor",
     "espn": "4883647",
     "status": null,
@@ -1840,15 +1849,6 @@ window.FREE_AGENTS = [
     "fpts": 13.54,
     "avg": 6.33,
     "last": 5.7
-  },
-  {
-    "name": "Packers",
-    "status": null,
-    "team_abbr": "GB",
-    "pos": "D/ST",
-    "fpts": 8.31,
-    "avg": 6.67,
-    "last": 7
   },
   {
     "name": "Cairo Santos",
@@ -1920,16 +1920,6 @@ window.FREE_AGENTS = [
     "last": 22.2
   },
   {
-    "name": "Brian Robinson Jr.",
-    "espn": "4241474",
-    "status": null,
-    "team_abbr": "ATL",
-    "pos": "RB",
-    "fpts": 8.99,
-    "avg": 7.58,
-    "last": 4.2
-  },
-  {
     "name": "Chris Godwin Jr.",
     "espn": "3116165",
     "status": null,
@@ -1938,6 +1928,16 @@ window.FREE_AGENTS = [
     "fpts": 11.81,
     "avg": 4.52,
     "last": 7.3
+  },
+  {
+    "name": "Brian Robinson Jr.",
+    "espn": "4241474",
+    "status": null,
+    "team_abbr": "ATL",
+    "pos": "RB",
+    "fpts": 8.99,
+    "avg": 7.58,
+    "last": 4.2
   },
   {
     "name": "Devaughn Vele",
